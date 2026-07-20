@@ -1,0 +1,3604 @@
+{
+  "version": 1,
+  "sourceFiles": ["PrometIn.pdf"],
+  "missingAttachments": [
+    "Attachment 2: not found in the Cursor attachments folder for this conversation.",
+    "Attachment 3: not found in the Cursor attachments folder for this conversation."
+  ],
+  "templates": [
+    {
+      "id": "achievement-post",
+      "slug": "achievement-post",
+      "title": "Achievement Post",
+      "category": "linkedin-posts",
+      "subcategory": "achievement",
+      "description": "Celebrate a meaningful professional achievement on LinkedIn.",
+      "difficulty": "beginner",
+      "estimated_time": "2 min",
+      "tags": ["linkedin posts", "achievement", "multi-variant"],
+      "language": "en",
+      "featured": false,
+      "popular": true,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "achievement-post-v1",
+          "name": "Professional",
+          "body": "of [describe the achievement]. The post should highlight the significance of this milestone, the effort and perseverance required to accomplish it, and the lessons I learned throughout the journey. My goal is to share this accomplishment in a way that inspires my professional network while remaining genuine, humble, and credible. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief description of the achievement and why it matters,\n(3) key challenges, experiences, or lessons that contributed to my success,\n(4) sincere appreciation for the people, mentors, or organizations that supported me, and\n(5) a memorable closing sentence that reflects on future goals or continued growth. Avoid clichés, generic AI-generated phrases, exaggerated claims, excessive emojis, and overly promotional language. Write like a real professional sharing a meaningful accomplishment on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "achievement-post-v2",
+          "name": "Storytelling",
+          "body": "Write a LinkedIn post highlighting my achievement of [describe the achievement] and explain why this milestone is meaningful to my professional journey. My goal is to share the experience in a way that provides value, inspires others, and encourages meaningful engagement rather than simply announcing the accomplishment. Keep it between [word count] words. The post must include:\n(1) a strong opening that sparks curiosity,\n(2) the story behind the achievement, including the challenges, setbacks, or key moments that made it worthwhile,\n(3) the most valuable lesson or insight I gained from the experience,\n(4) recognition of the people, team, mentors, or organization that contributed to my success when appropriate, and\n(5) a thoughtful closing that invites readers to reflect or share their own experiences. Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated claims, and overused motivational quotes. Write like a genuine professional sharing an authentic milestone on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "describe-the-achievement",
+          "label": "describe the achievement",
+          "placeholder": "[describe the achievement]",
+          "type": "long_text",
+          "description": "Provide describe the achievement."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, exaggerated claims, excessive emojis, and overly promotional language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief description of the achievement and why it matters, (3) key challenges, experiences, or lessons that contributed to my success, (4) sincere appreciation for the people, mentors, or organizations that supported me, and (5) a memorable closing sentence that reflects on future goals or continued growth",
+        "Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated claims, and overused motivational quotes.",
+        "The post must include: (1) a strong opening that sparks curiosity, (2) the story behind the achievement, including the challenges, setbacks, or key moments that made it worthwhile, (3) the most valuable lesson or insight I gained from the experience, (4) recognition of the people, team, mentors, or organization that contributed to my success when appropriate, and (5) a thoughtful closing that invites readers to reflect or share their own experiences"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": "achievement",
+      "example_output": null
+    },
+    {
+      "id": "bootcamp-post",
+      "slug": "bootcamp-post",
+      "title": "Bootcamp Post",
+      "category": "linkedin-posts",
+      "subcategory": "certification",
+      "description": "Share starting or joining a professional bootcamp.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "certification", "multi-variant"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "bootcamp-post-v1",
+          "name": "Professional",
+          "body": "Write a LinkedIn post announcing that I have been accepted into the [Bootcamp Name] at [Organization Name]. My goal is to share this exciting milestone while expressing my enthusiasm for learning, professional growth, and the opportunities this experience will bring. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief explanation of the bootcamp and why I chose to join it,\n(3) what I hope to learn, the skills I aim to develop, and how this aligns with my career goals,\n(4) sincere gratitude to everyone who supported or encouraged me throughout my journey, and\n(5) a memorable closing sentence that reflects my commitment to continuous learning and making the most of this opportunity. Avoid clichés, generic AI-generated phrases, exaggerated claims, excessive emojis, and overly promotional language. Write like a real learner sharing a meaningful professional milestone on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "bootcamp-post-v2",
+          "name": "Soft open",
+          "body": "Write a LinkedIn post about beginning my journey in the [Bootcamp Name] at [Organization Name]. My goal is to share my excitement for this new learning experience while demonstrating curiosity, commitment, and a growth mindset. Keep it between [word count] words. The post must include:\n(1) an engaging opening that sparks curiosity without immediately mentioning the bootcamp,\n(2) a brief explanation of why I chose this program and what makes it meaningful to my professional development,\n(3) the specific skills, technologies, or knowledge I look forward to gaining,\n(4) appreciation for the opportunity and recognition of the people or organization that made it possible, and\n(5) a thoughtful closing sentence about embracing challenges, continuous learning, and the journey ahead. Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated enthusiasm, and overly formal corporate language. Write like a real student or early-career professional sharing the start of an exciting learning journey on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "bootcamp-name",
+          "label": "Bootcamp Name",
+          "placeholder": "[Bootcamp Name]",
+          "type": "text",
+          "description": "Provide Bootcamp Name."
+        },
+        {
+          "id": "organization-name",
+          "label": "Organization Name",
+          "placeholder": "[Organization Name]",
+          "type": "text",
+          "description": "Provide Organization Name."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, exaggerated claims, excessive emojis, and overly promotional language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief explanation of the bootcamp and why I chose to join it, (3) what I hope to learn, the skills I aim to develop, and how this aligns with my career goals, (4) sincere gratitude to everyone who supported or encouraged me throughout my journey, and (5) a memorable closing sentence that reflects my commitment to continuous learning and making the most of this opportunity",
+        "Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated enthusiasm, and overly formal corporate language.",
+        "The post must include: (1) an engaging opening that sparks curiosity without immediately mentioning the bootcamp, (2) a brief explanation of why I chose this program and what makes it meaningful to my professional development, (3) the specific skills, technologies, or knowledge I look forward to gaining, (4) appreciation for the opportunity and recognition of the people or organization that made it possible, and (5) a thoughtful closing sentence about embracing challenges, continuous learning, and the journey ahead"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "certification-post",
+      "slug": "certification-post",
+      "title": "Certification Post",
+      "category": "linkedin-posts",
+      "subcategory": "certification",
+      "description": "Announce earning a new certificate.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "certification"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "certification-post-v1",
+          "name": "Professional",
+          "body": "Write a LinkedIn post celebrating that I have earned the [Certificate Name] from [Organization Name]. My goal is to share this achievement in a way that highlights my commitment to continuous learning, professional development, and expanding my expertise while inspiring others to invest in their own growth. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief explanation of what the certification covers and why I decided to pursue it,\n(3) the key knowledge, skills, or insights I gained throughout the learning process,\n(4) genuine appreciation for the organization, instructors, mentors, or anyone who supported my learning journey, and\n(5) a memorable closing sentence that reflects my commitment to lifelong learning and applying these new skills in future opportunities. Avoid clichés, generic AI-generated phrases, exaggerated claims, excessive emojis, and overly promotional language. Write like a real professional proudly sharing a meaningful learning milestone on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "certificate-name",
+          "label": "Certificate Name",
+          "placeholder": "[Certificate Name]",
+          "type": "text",
+          "description": "Provide Certificate Name."
+        },
+        {
+          "id": "organization-name",
+          "label": "Organization Name",
+          "placeholder": "[Organization Name]",
+          "type": "text",
+          "description": "Provide Organization Name."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, exaggerated claims, excessive emojis, and overly promotional language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief explanation of what the certification covers and why I decided to pursue it, (3) the key knowledge, skills, or insights I gained throughout the learning process, (4) genuine appreciation for the organization, instructors, mentors, or anyone who supported my learning journey, and (5) a memorable closing sentence that reflects my commitment to lifelong learning and applying these new skills in future opportunities"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "conference-post",
+      "slug": "conference-post",
+      "title": "Conference Post",
+      "category": "linkedin-posts",
+      "subcategory": "event-attendance",
+      "description": "Share takeaways from a conference.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "event attendance"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "conference-post-v1",
+          "name": "Professional",
+          "body": "Write a LinkedIn post about attending [Conference Name] hosted by [Organization]. My goal is to share the most valuable insights, connections, and experiences I gained while highlighting the importance of continuous learning and professional networking. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief introduction to the conference and why I chose to attend,\n(3) the key ideas, discussions, or trends that had the greatest impact on me,\n(4) appreciation for the speakers, organizers, and everyone who contributed to making the event valuable, and\n(5) a memorable closing sentence reflecting on how this experience will influence my future learning or career. Avoid clichés, generic AI-generated phrases, excessive event summarization, exaggerated praise, excessive emojis, and overly promotional language. Write like a real professional reflecting on a meaningful conference experience on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "conference-name",
+          "label": "Conference Name",
+          "placeholder": "[Conference Name]",
+          "type": "text",
+          "description": "Provide Conference Name."
+        },
+        {
+          "id": "organization",
+          "label": "Organization",
+          "placeholder": "[Organization]",
+          "type": "text",
+          "description": "Provide Organization."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, excessive event summarization, exaggerated praise, excessive emojis, and overly promotional language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief introduction to the conference and why I chose to attend, (3) the key ideas, discussions, or trends that had the greatest impact on me, (4) appreciation for the speakers, organizers, and everyone who contributed to making the event valuable, and (5) a memorable closing sentence reflecting on how this experience will influence my future learning or career"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "event-attendance-post",
+      "slug": "event-attendance-post",
+      "title": "Event Attendance Post",
+      "category": "linkedin-posts",
+      "subcategory": "event-attendance",
+      "description": "Share insights from attending a professional event.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "event attendance"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "event-attendance-post-v1",
+          "name": "Professional",
+          "body": "Write a LinkedIn post about attending [Event Name] hosted by [Organization] featuring [Speaker/Guest]. My goal is to share the key insights I gained from the event, reflect on how the experience contributed to my professional growth, and highlight the value of continuous learning and networking. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief introduction to the event and why I chose to attend,\n(3) the most valuable insights, ideas, or lessons I took away from the session,\n(4) appreciation for the organizers, speakers, or everyone involved in making the event meaningful, and\n(5) a memorable closing sentence that encourages continuous learning and professional development. Avoid clichés, generic AI-generated phrases, excessive event summarization, exaggerated praise, and overly promotional language. Write like a real professional reflecting on a valuable learning experience on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "event-name",
+          "label": "Event Name",
+          "placeholder": "[Event Name]",
+          "type": "text",
+          "description": "Provide Event Name."
+        },
+        {
+          "id": "organization",
+          "label": "Organization",
+          "placeholder": "[Organization]",
+          "type": "text",
+          "description": "Provide Organization."
+        },
+        {
+          "id": "speaker-guest",
+          "label": "Speaker/Guest",
+          "placeholder": "[Speaker/Guest]",
+          "type": "text",
+          "description": "Provide Speaker/Guest."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, excessive event summarization, exaggerated praise, and overly promotional language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief introduction to the event and why I chose to attend, (3) the most valuable insights, ideas, or lessons I took away from the session, (4) appreciation for the organizers, speakers, or everyone involved in making the event meaningful, and (5) a memorable closing sentence that encourages continuous learning and professional development"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "graduation-post",
+      "slug": "graduation-post",
+      "title": "Graduation Post",
+      "category": "linkedin-posts",
+      "subcategory": "graduation",
+      "description": "Announce your graduation with authentic gratitude and a clear next chapter.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "graduation", "recruiter"],
+      "language": "en",
+      "featured": true,
+      "popular": true,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "graduation-post-v1",
+          "name": "Professional",
+          "body": "Write a graduation announcement for [social media platform] celebrating my graduation from [University Name] with a degree in [Major]. The announcement should reflect my academic journey, personal growth, and the challenges I overcame while expressing genuine gratitude to my family, friends, professors, and mentors who supported me along the way. My goal is to share this milestone in a way that feels authentic, inspiring, and memorable while maintaining a humble and confident tone. Keep it between [word count] words. The announcement must include:\n(1) a compelling opening that immediately captures attention,\n(2) a brief reflection on my university experience and how it shaped me,\n(3) sincere appreciation for those who contributed to my success,\n(4) excitement for the next chapter of my career or education, and\n(5) a powerful closing sentence that leaves a lasting impression. Avoid clichés, generic AI-generated phrases, excessive emojis, and exaggerated achievements. Write like a real graduate sharing a meaningful life milestone, and format the response with a headline, the graduation announcement, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "social-media-platform",
+          "label": "social media platform",
+          "placeholder": "[social media platform]",
+          "type": "text",
+          "description": "Provide social media platform."
+        },
+        {
+          "id": "university-name",
+          "label": "University Name",
+          "placeholder": "[University Name]",
+          "type": "text",
+          "description": "Provide University Name."
+        },
+        {
+          "id": "major",
+          "label": "Major",
+          "placeholder": "[Major]",
+          "type": "text",
+          "description": "Provide Major."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, excessive emojis, and exaggerated achievements."
+      ],
+      "output_format": "format the response with a headline, the graduation announcement, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": "graduation",
+      "example_output": null
+    },
+    {
+      "id": "hackathon-post",
+      "slug": "hackathon-post",
+      "title": "Hackathon Post",
+      "category": "linkedin-posts",
+      "subcategory": "project-showcase",
+      "description": "Reflect on participating in a hackathon.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "project showcase", "multi-variant"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "hackathon-post-v1",
+          "name": "Professional",
+          "body": "Write a LinkedIn post about participating in [Hackathon Name] organized by [Organization]. My goal is to share my experience, highlight what I learned, and reflect on the value of collaboration, innovation, and problem-solving throughout the hackathon. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief introduction to the hackathon and why I decided to participate,\n(3) an overview of the challenge, project, or idea my team worked on without revealing unnecessary technical details,\n(4) the most valuable lessons, skills, or experiences I gained from collaborating under pressure,\n(5) sincere appreciation for my teammates, mentors, organizers, and everyone who contributed to the experience, and\n(6) a memorable closing sentence that reflects my enthusiasm for future innovation, teamwork, and continuous learning. Avoid clichés, generic AI-generated phrases, excessive technical jargon, exaggerated claims, excessive emojis, and overly promotional language. Write like a real participant reflecting on a meaningful hackathon experience on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "hackathon-post-v2",
+          "name": "Soft open",
+          "body": "Write a LinkedIn post reflecting on my experience at [Hackathon Name], where I collaborated with a team to solve a real-world challenge under tight deadlines. My goal is to share the experience as a journey of learning, creativity, and teamwork rather than focusing solely on the outcome. Keep it between [word count] words. The post must include:\n(1) an engaging opening that sparks curiosity without immediately mentioning the hackathon,\n(2) a brief overview of the event and the challenge my team tackled,\n(3) key lessons I learned about teamwork, innovation, problem-solving, and working under pressure,\n(4) appreciation for my teammates, mentors, judges, and organizers who made the experience valuable, and\n(5) a thoughtful closing sentence that reflects my motivation to keep building, learning, and participating in future challenges. Mention any awards or achievements only if applicable: [Award or Achievement]. Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated claims, unnecessary technical details, and overly formal corporate language. Write like a real participant sharing an authentic and memorable hackathon experience on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "hackathon-name",
+          "label": "Hackathon Name",
+          "placeholder": "[Hackathon Name]",
+          "type": "text",
+          "description": "Provide Hackathon Name."
+        },
+        {
+          "id": "organization",
+          "label": "Organization",
+          "placeholder": "[Organization]",
+          "type": "text",
+          "description": "Provide Organization."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        },
+        {
+          "id": "award-or-achievement",
+          "label": "Award or Achievement",
+          "placeholder": "[Award or Achievement]",
+          "type": "text",
+          "description": "Provide Award or Achievement."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, excessive technical jargon, exaggerated claims, excessive emojis, and overly promotional language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief introduction to the hackathon and why I decided to participate, (3) an overview of the challenge, project, or idea my team worked on without revealing unnecessary technical details, (4) the most valuable lessons, skills, or experiences I gained from collaborating under pressure, (5) sincere appreciation for my teammates, mentors, organizers, and everyone who contributed to the experience, and (6) a memorable closing sentence that reflects my enthusiasm for future innovation, teamwork, and continuous learning",
+        "Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated claims, unnecessary technical details, and overly formal corporate language.",
+        "The post must include: (1) an engaging opening that sparks curiosity without immediately mentioning the hackathon, (2) a brief overview of the event and the challenge my team tackled, (3) key lessons I learned about teamwork, innovation, problem-solving, and working under pressure, (4) appreciation for my teammates, mentors, judges, and organizers who made the experience valuable, and (5) a thoughtful closing sentence that reflects my motivation to keep building, learning, and participating in future challenges"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "internship-post",
+      "slug": "internship-post",
+      "title": "Internship Post",
+      "category": "linkedin-posts",
+      "subcategory": "internship",
+      "description": "Announce starting a new internship.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "internship", "recruiter"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "internship-post-v1",
+          "name": "Early career",
+          "body": "Write a LinkedIn post announcing that I have started an internship at [Company Name] as a [Internship Role]. My goal is to share this exciting milestone in a way that reflects my enthusiasm, professionalism, and willingness to learn while making a positive first impression on my network. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief introduction to the internship role and why this opportunity is meaningful to my career,\n(3) genuine gratitude to the company, team, or everyone who supported me throughout the application process,\n(4) excitement about the skills, experiences, and challenges I look forward to during the internship, and\n(5) a memorable closing sentence that expresses my commitment to learning and growth. Avoid clichés, generic AI-generated phrases, exaggerated excitement, excessive emojis, and overly formal or corporate language. Write like a real student or early-career professional sharing an important career milestone on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "company-name",
+          "label": "Company Name",
+          "placeholder": "[Company Name]",
+          "type": "text",
+          "description": "Provide Company Name."
+        },
+        {
+          "id": "internship-role",
+          "label": "Internship Role",
+          "placeholder": "[Internship Role]",
+          "type": "text",
+          "description": "Provide Internship Role."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, exaggerated excitement, excessive emojis, and overly formal or corporate language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief introduction to the internship role and why this opportunity is meaningful to my career, (3) genuine gratitude to the company, team, or everyone who supported me throughout the application process, (4) excitement about the skills, experiences, and challenges I look forward to during the internship, and (5) a memorable closing sentence that expresses my commitment to learning and growth"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": "internship",
+      "example_output": null
+    },
+    {
+      "id": "new-job-post",
+      "slug": "new-job-post",
+      "title": "New Job Post",
+      "category": "linkedin-posts",
+      "subcategory": "new-job",
+      "description": "Announce starting a new role.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "new job", "recruiter", "multi-variant"],
+      "language": "en",
+      "featured": false,
+      "popular": true,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "new-job-post-v1",
+          "name": "Professional",
+          "body": "Write a LinkedIn post announcing that I have started a new position as [Job Title] at [Company Name]. My goal is to share this career milestone in a way that feels authentic, professional, and inspiring while expressing my excitement for this new chapter. Keep it between [word count] words. The post must include:\n(1) a compelling opening that immediately captures attention,\n(2) a brief reflection on the journey that led me to this opportunity,\n(3) sincere gratitude to the people, mentors, colleagues, or organizations that supported my growth,\n(4) enthusiasm for the new role, responsibilities, and opportunities to learn and contribute, and\n(5) a memorable closing sentence that reflects my commitment to continuous growth and making a meaningful impact. Avoid clichés, generic AI-generated phrases, exaggerated claims, excessive emojis, and overly corporate language. Write like a real professional announcing a meaningful career milestone on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "new-job-post-v2",
+          "name": "Alternative",
+          "body": "Write a LinkedIn post announcing that I have joined [Company Name] as a [Job Title]. My goal is to introduce this new chapter of my career while sharing my excitement, gratitude, and professional aspirations in a way that feels genuine and memorable. Keep it between [word count] words. The post must include:\n(1) an engaging opening that captures attention without directly announcing the new job in the first sentence,\n(2) a brief reflection on the journey, experiences, or decisions that led me to this opportunity,\n(3) appreciation for everyone who supported me along the way, including mentors, colleagues, friends, or family where appropriate,\n(4) excitement about collaborating with my new team, contributing to meaningful work, and continuing to grow professionally, and\n(5) a strong closing sentence that expresses optimism for the future and invites my network to follow my journey. Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated enthusiasm, and overly formal corporate language. Write like a real professional sharing an exciting career update on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "job-title",
+          "label": "Job Title",
+          "placeholder": "[Job Title]",
+          "type": "text",
+          "description": "Provide Job Title."
+        },
+        {
+          "id": "company-name",
+          "label": "Company Name",
+          "placeholder": "[Company Name]",
+          "type": "text",
+          "description": "Provide Company Name."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, exaggerated claims, excessive emojis, and overly corporate language.",
+        "The post must include: (1) a compelling opening that immediately captures attention, (2) a brief reflection on the journey that led me to this opportunity, (3) sincere gratitude to the people, mentors, colleagues, or organizations that supported my growth, (4) enthusiasm for the new role, responsibilities, and opportunities to learn and contribute, and (5) a memorable closing sentence that reflects my commitment to continuous growth and making a meaningful impact",
+        "Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated enthusiasm, and overly formal corporate language.",
+        "The post must include: (1) an engaging opening that captures attention without directly announcing the new job in the first sentence, (2) a brief reflection on the journey, experiences, or decisions that led me to this opportunity, (3) appreciation for everyone who supported me along the way, including mentors, colleagues, friends, or family where appropriate, (4) excitement about collaborating with my new team, contributing to meaningful work, and continuing to grow professionally, and (5) a strong closing sentence that expresses optimism for the future and invites my network to follow my journey"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": "new-role",
+      "example_output": null
+    },
+    {
+      "id": "online-course-post",
+      "slug": "online-course-post",
+      "title": "Online Course Post",
+      "category": "linkedin-posts",
+      "subcategory": "certification",
+      "description": "Announce completing an online course.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "certification"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "online-course-post-v1",
+          "name": "Professional",
+          "body": "on [Course Name] offered by [Platform or Organization]. My goal is to share what I learned, demonstrate my commitment to continuous learning, and highlight how this knowledge will support my professional growth. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief explanation of why I chose this course,\n(3) the most valuable skills, concepts, or insights I gained and how I plan to apply them in real-world situations,\n(4) appreciation for the instructors, platform, or organization that provided the learning experience, and\n(5) a memorable closing sentence that reflects my commitment to lifelong learning and continuous improvement. Avoid clichés, generic AI-generated phrases, excessive course summarization, exaggerated claims, excessive emojis, and overly promotional language. Write like a real professional sharing a meaningful online learning experience on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "course-name",
+          "label": "Course Name",
+          "placeholder": "[Course Name]",
+          "type": "text",
+          "description": "Provide Course Name."
+        },
+        {
+          "id": "platform-or-organization",
+          "label": "Platform or Organization",
+          "placeholder": "[Platform or Organization]",
+          "type": "text",
+          "description": "Provide Platform or Organization."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, excessive course summarization, exaggerated claims, excessive emojis, and overly promotional language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief explanation of why I chose this course, (3) the most valuable skills, concepts, or insights I gained and how I plan to apply them in real-world situations, (4) appreciation for the instructors, platform, or organization that provided the learning experience, and (5) a memorable closing sentence that reflects my commitment to lifelong learning and continuous improvement"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "open-to-work-post",
+      "slug": "open-to-work-post",
+      "title": "Open To Work Post",
+      "category": "linkedin-posts",
+      "subcategory": "open-to-work",
+      "description": "Announce that you are open to work opportunities.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "open to work", "recruiter", "multi-variant"],
+      "language": "en",
+      "featured": true,
+      "popular": true,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "open-to-work-post-v1",
+          "name": "Soft open",
+          "body": "Write a LinkedIn \"Open to Work\" post announcing that I am actively seeking new opportunities as a [Target Role] in [Industry/Field]. My goal is to professionally introduce myself, highlight my skills and experience, and increase my visibility to recruiters, hiring managers, and industry professionals. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention without immediately stating that I am job searching,\n(2) a concise overview of my background, key skills, and areas of expertise,\n(3) the type of roles, industries, or opportunities I am looking for,\n(4) the value I can bring to a team or organization through my knowledge, experience, and mindset,\n(5) sincere appreciation for anyone willing to support my job search by sharing opportunities or making introductions, and\n(6) a confident and optimistic closing sentence that encourages professional connections. Avoid clichés, generic AI-generated phrases, desperate or overly emotional language, exaggerated claims, excessive emojis, and overly promotional wording. Write like a confident professional who is excited about their next career opportunity on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "open-to-work-post-v2",
+          "name": "Soft open 2",
+          "body": "Write a LinkedIn post announcing that I am open to new career opportunities in [Target Role] within [Industry/Field]. My goal is to share this career transition in a positive, confident, and authentic way while encouraging meaningful connections with professionals, recruiters, and hiring managers. Keep it between [word count] words. The post must include:\n(1) an engaging opening that reflects on growth, change, or new beginnings without immediately mentioning that I am looking for a job,\n(2) a brief summary of my professional background, accomplishments, and the skills I have developed,\n(3) the type of roles, industries, or challenges I am excited to pursue next,\n(4) how I can contribute to an organization through my expertise, problem-solving abilities, and willingness to learn, and\n(5) a memorable closing sentence inviting my network to reach out if they know of opportunities that align with my background. Avoid clichés, generic AI-generated phrases, desperate job-seeking language, exaggerated claims, excessive emojis, and overly formal corporate wording. Write like a proactive professional confidently sharing the next step in their career journey on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "open-to-work-post-v3",
+          "name": "Concise",
+          "body": "Write a concise LinkedIn \"Open to Work\" post announcing that I am seeking new opportunities as a [Target Role] in [Industry/Field]. My goal is to professionally share my job search while highlighting my experience, skills, and enthusiasm for the next step in my career. Keep it between 80–120 words. The post must include:\n(1) a strong opening that captures attention,\n(2) a brief summary of my background and key skills,\n(3) the type of opportunities I am looking for, and\n(4) a confident closing inviting my network to connect or share relevant opportunities. Avoid clichés, generic AI-generated phrases, desperate language, exaggerated claims, excessive emojis, and overly formal wording. Write like a confident professional making a clear and authentic career announcement on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "target-role",
+          "label": "Target Role",
+          "placeholder": "[Target Role]",
+          "type": "text",
+          "description": "Provide Target Role."
+        },
+        {
+          "id": "industry-field",
+          "label": "Industry/Field",
+          "placeholder": "[Industry/Field]",
+          "type": "text",
+          "description": "Provide Industry/Field."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, desperate or overly emotional language, exaggerated claims, excessive emojis, and overly promotional wording.",
+        "The post must include: (1) a compelling opening that captures attention without immediately stating that I am job searching, (2) a concise overview of my background, key skills, and areas of expertise, (3) the type of roles, industries, or opportunities I am looking for, (4) the value I can bring to a team or organization through my knowledge, experience, and mindset, (5) sincere appreciation for anyone willing to support my job search by sharing opportunities or making introductions, and (6) a confident and optimistic closing sentence that encourages professional connections",
+        "Avoid clichés, generic AI-generated phrases, desperate job-seeking language, exaggerated claims, excessive emojis, and overly formal corporate wording.",
+        "The post must include: (1) an engaging opening that reflects on growth, change, or new beginnings without immediately mentioning that I am looking for a job, (2) a brief summary of my professional background, accomplishments, and the skills I have developed, (3) the type of roles, industries, or challenges I am excited to pursue next, (4) how I can contribute to an organization through my expertise, problem-solving abilities, and willingness to learn, and (5) a memorable closing sentence inviting my network to reach out if they know of opportunities that align with my background",
+        "Keep it between 80–120 words.",
+        "Avoid clichés, generic AI-generated phrases, desperate language, exaggerated claims, excessive emojis, and overly formal wording.",
+        "The post must include: (1) a strong opening that captures attention, (2) a brief summary of my background and key skills, (3) the type of opportunities I am looking for, and (4) a confident closing inviting my network to connect or share relevant opportunities"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": "open-to-work",
+      "example_output": null
+    },
+    {
+      "id": "portfolio-post",
+      "slug": "portfolio-post",
+      "title": "Portfolio Post",
+      "category": "linkedin-posts",
+      "subcategory": "portfolio",
+      "description": "Introduce your portfolio to your network.",
+      "difficulty": "beginner",
+      "estimated_time": "2 min",
+      "tags": ["linkedin posts", "portfolio", "multi-variant"],
+      "language": "en",
+      "featured": true,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "portfolio-post-v1",
+          "name": "Feedback reply",
+          "body": "Write a LinkedIn post announcing the launch of my professional portfolio. My goal is to showcase my work, skills, and projects while inviting my network to explore my portfolio and learn more about my experience. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief explanation of why I decided to build my portfolio and what it represents,\n(3) highlights of the types of projects, skills, or experiences visitors can expect to find,\n(4) a reflection on what I learned while creating it and how it reflects my professional growth, and\n(5) a strong closing sentence that encourages readers to visit the portfolio and share their thoughts or feedback. Include the portfolio link: [Portfolio URL]. Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated claims, and overly formal corporate language. Write like a real professional proudly introducing a portfolio that reflects their journey and expertise on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "portfolio-post-v2",
+          "name": "Soft open",
+          "body": "Write a LinkedIn post introducing my newly launched portfolio as a reflection of my professional journey, projects, and continuous growth. My goal is to give my network a genuine overview of who I am, what I build, and the value I can bring through my work while encouraging meaningful engagement. Keep it between [word count] words. The post must include:\n(1) an engaging opening that sparks curiosity without immediately mentioning the portfolio,\n(2) a brief story about why I decided to create it,\n(3) an overview of the projects, technical skills, certifications, achievements, or experiences featured in it,\n(4) what I hope visitors will gain from exploring my work, and\n(5) a memorable closing sentence inviting readers to explore my portfolio and share their feedback. Include the portfolio link: [Portfolio URL]. Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated claims, and overly sales-oriented language. Write like a real professional sharing a milestone that represents their personal brand and career journey on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        },
+        {
+          "id": "portfolio-url",
+          "label": "Portfolio URL",
+          "placeholder": "[Portfolio URL]",
+          "type": "text",
+          "description": "Provide Portfolio URL."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated claims, and overly formal corporate language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief explanation of why I decided to build my portfolio and what it represents, (3) highlights of the types of projects, skills, or experiences visitors can expect to find, (4) a reflection on what I learned while creating it and how it reflects my professional growth, and (5) a strong closing sentence that encourages readers to visit the portfolio and share their thoughts or feedback",
+        "Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated claims, and overly sales-oriented language.",
+        "The post must include: (1) an engaging opening that sparks curiosity without immediately mentioning the portfolio, (2) a brief story about why I decided to create it, (3) an overview of the projects, technical skills, certifications, achievements, or experiences featured in it, (4) what I hope visitors will gain from exploring my work, and (5) a memorable closing sentence inviting readers to explore my portfolio and share their feedback"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": "portfolio",
+      "example_output": null
+    },
+    {
+      "id": "license-post",
+      "slug": "license-post",
+      "title": "Professional License Post",
+      "category": "linkedin-posts",
+      "subcategory": "certification",
+      "description": "Announce earning a professional license.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "certification"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "license-post-v1",
+          "name": "Professional",
+          "body": "Write a LinkedIn post announcing that I have earned the [License Name] in [Field/Specialization] from [Issuing Organization]. My goal is to share this professional milestone while demonstrating my commitment to building expertise, meeting industry standards, and continuously advancing my career. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief explanation of what this license represents and why it is important in my field,\n(3) a reflection on the preparation, dedication, or challenges involved in obtaining it,\n(4) sincere appreciation for the people, mentors, or organizations that supported my journey when appropriate, and\n(5) a memorable closing sentence that expresses my excitement about applying this qualification to future opportunities and continued professional growth. Avoid clichés, generic AI-generated phrases, exaggerated claims, excessive emojis, and overly promotional language. Write like a real professional proudly sharing an important career milestone on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "license-name",
+          "label": "License Name",
+          "placeholder": "[License Name]",
+          "type": "text",
+          "description": "Provide License Name."
+        },
+        {
+          "id": "field-specialization",
+          "label": "Field/Specialization",
+          "placeholder": "[Field/Specialization]",
+          "type": "text",
+          "description": "Provide Field/Specialization."
+        },
+        {
+          "id": "issuing-organization",
+          "label": "Issuing Organization",
+          "placeholder": "[Issuing Organization]",
+          "type": "text",
+          "description": "Provide Issuing Organization."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, exaggerated claims, excessive emojis, and overly promotional language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief explanation of what this license represents and why it is important in my field, (3) a reflection on the preparation, dedication, or challenges involved in obtaining it, (4) sincere appreciation for the people, mentors, or organizations that supported my journey when appropriate, and (5) a memorable closing sentence that expresses my excitement about applying this qualification to future opportunities and continued professional growth"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "project-showcase-post",
+      "slug": "project-showcase-post",
+      "title": "Project Showcase Post",
+      "category": "linkedin-posts",
+      "subcategory": "project-showcase",
+      "description": "Showcase a project with problem, solution, and lessons.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "project showcase", "multi-variant"],
+      "language": "en",
+      "featured": true,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "project-showcase-post-v1",
+          "name": "Feedback reply",
+          "body": "Write a LinkedIn post announcing my latest project, [Project Name]. My goal is to introduce the project, explain the problem it solves, and showcase the value it delivers while demonstrating my skills, creativity, and learning throughout the development process. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief explanation of the problem or challenge that inspired the project,\n(3) an overview of the solution, key features, technologies, or tools used,\n(4) the most valuable lessons or skills I gained while building it,\n(5) appreciation for anyone who contributed to or supported the project when appropriate, and\n(6) a memorable closing sentence inviting readers to explore the project and share their feedback. Include the project link if available: [Project URL]. Avoid clichés, generic AI-generated phrases, excessive technical jargon, exaggerated claims, excessive emojis, and overly promotional language. Write like a real professional proudly sharing a meaningful project on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "project-showcase-post-v2",
+          "name": "Soft open",
+          "body": "Write a LinkedIn post introducing my newly completed project, [Project Name], as a milestone in my learning and professional journey. My goal is to share not only what I built but also the thinking, problem-solving, and experience behind it. Keep it between [word count] words. The post must include:\n(1) an engaging opening that sparks curiosity without immediately revealing the project,\n(2) a brief description of the real-world problem the project addresses,\n(3) an overview of the solution, technologies, or key features without becoming overly technical,\n(4) the biggest challenges I faced and the lessons I learned while developing it,\n(5) what I'm most proud of and how this project contributed to my growth, and\n(6) a strong closing sentence inviting my network to explore the project and share their feedback. Include the project link if available: [Project URL]. Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated claims, excessive emojis, and overly sales-oriented language. Write like a real professional sharing a meaningful project that reflects their skills and passion on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "project-name",
+          "label": "Project Name",
+          "placeholder": "[Project Name]",
+          "type": "text",
+          "description": "Provide Project Name."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        },
+        {
+          "id": "project-url",
+          "label": "Project URL",
+          "placeholder": "[Project URL]",
+          "type": "text",
+          "description": "Provide Project URL."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, excessive technical jargon, exaggerated claims, excessive emojis, and overly promotional language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief explanation of the problem or challenge that inspired the project, (3) an overview of the solution, key features, technologies, or tools used, (4) the most valuable lessons or skills I gained while building it, (5) appreciation for anyone who contributed to or supported the project when appropriate, and (6) a memorable closing sentence inviting readers to explore the project and share their feedback",
+        "Avoid clichés, generic AI-generated phrases, excessive self-promotion, exaggerated claims, excessive emojis, and overly sales-oriented language.",
+        "The post must include: (1) an engaging opening that sparks curiosity without immediately revealing the project, (2) a brief description of the real-world problem the project addresses, (3) an overview of the solution, technologies, or key features without becoming overly technical, (4) the biggest challenges I faced and the lessons I learned while developing it, (5) what I'm most proud of and how this project contributed to my growth, and (6) a strong closing sentence inviting my network to explore the project and share their feedback"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": "project-showcase",
+      "example_output": null
+    },
+    {
+      "id": "promotion-post",
+      "slug": "promotion-post",
+      "title": "Promotion Post",
+      "category": "linkedin-posts",
+      "subcategory": "promotion",
+      "description": "Share a promotion milestone with humility and professional energy.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "promotion"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "promotion-post-v1",
+          "name": "Professional",
+          "body": "to [New Job Title] at [Company Name]. The post should celebrate this career milestone while reflecting on the journey, challenges, lessons, and growth that led me to this achievement. My goal is to share the news in a way that feels authentic, professional, and inspiring to my network while remaining humble and appreciative. Keep it between [word count] words. The post must include:\n(1) a compelling opening that immediately captures attention,\n(2) a brief reflection on the experiences and dedication that contributed to my promotion,\n(3) sincere gratitude to my colleagues, mentors, leaders, and team members who supported my growth,\n(4) enthusiasm for the new role, responsibilities, and opportunities ahead, and\n(5) a memorable closing sentence that encourages continued learning and professional growth. Avoid clichés, generic AI-generated phrases, exaggerated achievements, excessive emojis, and overly corporate language. Write like a real professional sharing a meaningful career milestone on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "new-job-title",
+          "label": "New Job Title",
+          "placeholder": "[New Job Title]",
+          "type": "text",
+          "description": "Provide New Job Title."
+        },
+        {
+          "id": "company-name",
+          "label": "Company Name",
+          "placeholder": "[Company Name]",
+          "type": "text",
+          "description": "Provide Company Name."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, exaggerated achievements, excessive emojis, and overly corporate language.",
+        "The post must include: (1) a compelling opening that immediately captures attention, (2) a brief reflection on the experiences and dedication that contributed to my promotion, (3) sincere gratitude to my colleagues, mentors, leaders, and team members who supported my growth, (4) enthusiasm for the new role, responsibilities, and opportunities ahead, and (5) a memorable closing sentence that encourages continued learning and professional growth"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": "promotion",
+      "example_output": null
+    },
+    {
+      "id": "team-leadership-post",
+      "slug": "team-leadership-post",
+      "title": "Team Leadership Post",
+      "category": "linkedin-posts",
+      "subcategory": "achievement",
+      "description": "Share lessons from leading a team.",
+      "difficulty": "beginner",
+      "estimated_time": "2 min",
+      "tags": ["linkedin posts", "achievement"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "team-leadership-post-v1",
+          "name": "Professional",
+          "body": "during [Project, Event, Initiative, or Competition]. My goal is to reflect on the experience, highlight the value of leadership and collaboration, and share the lessons I learned while guiding a team toward a common goal. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief introduction to the project or initiative and my role as the team lead,\n(3) the leadership challenges I faced and how I worked with the team to overcome them,\n(4) the key lessons I learned about communication, teamwork, decision-making, and accountability,\n(5) sincere appreciation for my teammates and everyone who contributed to the success of the project, and\n(6) a memorable closing sentence that reflects my continued growth as a leader. Avoid clichés, generic AI-generated phrases, exaggerated leadership claims, excessive emojis, and overly corporate language. Write like a real professional sharing an authentic leadership experience on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence.",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "project-event-initiative-or-competition",
+          "label": "Project, Event, Initiative, or Competition",
+          "placeholder": "[Project, Event, Initiative, or Competition]",
+          "type": "text",
+          "description": "Provide Project, Event, Initiative, or Competition."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, exaggerated leadership claims, excessive emojis, and overly corporate language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief introduction to the project or initiative and my role as the team lead, (3) the leadership challenges I faced and how I worked with the team to overcome them, (4) the key lessons I learned about communication, teamwork, decision-making, and accountability, (5) sincere appreciation for my teammates and everyone who contributed to the success of the project, and (6) a memorable closing sentence that reflects my continued growth as a leader"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "training-session-post",
+      "slug": "training-session-post",
+      "title": "Training Session Post",
+      "category": "linkedin-posts",
+      "subcategory": "event-attendance",
+      "description": "Share delivering or attending a training session.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": ["linkedin posts", "event attendance"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "training-session-post-v1",
+          "name": "Professional",
+          "body": "Write a LinkedIn post about delivering a workshop, training session, or speaking at an event on [Topic] hosted by [Organization]. My goal is to share this experience while reflecting on the value of knowledge sharing, public speaking, and engaging with the audience in a meaningful way. Keep it between [word count] words. The post must include:\n(1) a compelling opening that captures attention,\n(2) a brief introduction to the workshop or session and its purpose,\n(3) the key topics, insights, or discussions covered,\n(4) what I learned from interacting with the audience and how the experience contributed to my personal and professional growth,\n(5) sincere appreciation for the organizers, attendees, and everyone who made the session successful, and\n(6) a memorable closing sentence expressing my enthusiasm for future speaking and knowledge-sharing opportunities. Avoid clichés, generic AI-generated phrases, exaggerated claims, excessive emojis, and overly promotional language. Write like a real professional reflecting on a rewarding speaking experience on LinkedIn, and format the response with a headline, the LinkedIn post, and a closing sentence. —————————————————————————————————————————————————————————————",
+          "tone": "professional",
+          "rctcf": {
+            "role": false,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "topic",
+          "label": "Topic",
+          "placeholder": "[Topic]",
+          "type": "text",
+          "description": "Provide Topic."
+        },
+        {
+          "id": "organization",
+          "label": "Organization",
+          "placeholder": "[Organization]",
+          "type": "text",
+          "description": "Provide Organization."
+        },
+        {
+          "id": "word-count",
+          "label": "word count",
+          "placeholder": "[word count]",
+          "type": "text",
+          "description": "Provide word count."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Avoid clichés and generic AI-sounding phrases."
+      ],
+      "constraints": [
+        "Keep it between [word count] words.",
+        "Avoid clichés, generic AI-generated phrases, exaggerated claims, excessive emojis, and overly promotional language.",
+        "The post must include: (1) a compelling opening that captures attention, (2) a brief introduction to the workshop or session and its purpose, (3) the key topics, insights, or discussions covered, (4) what I learned from interacting with the audience and how the experience contributed to my personal and professional growth, (5) sincere appreciation for the organizers, attendees, and everyone who made the session successful, and (6) a memorable closing sentence expressing my enthusiasm for future speaking and knowledge-sharing opportunities"
+      ],
+      "output_format": "format the response with a headline, the LinkedIn post, and a closing sentence.",
+      "rctcf": {
+        "role": false,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "experience",
+      "slug": "experience",
+      "title": "Experience Description",
+      "category": "linkedin-profile",
+      "subcategory": "experience",
+      "description": "Generate a polished LinkedIn Experience section.",
+      "difficulty": "intermediate",
+      "estimated_time": "2 min",
+      "tags": ["linkedin profile", "experience", "recruiter", "multi-variant"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "experience-v1",
+          "name": "Recruiter-focused",
+          "body": "Act as a professional resume writer and LinkedIn optimization expert with deep knowledge of recruiter expectations and hiring best practices. Your task is to generate a polished LinkedIn Experience section using the user's job title, company, responsibilities, projects, technologies, achievements, and employment history. Present the experience in a professional and achievement-oriented manner that emphasizes measurable impact, problem-solving, collaboration, leadership, and technical contributions whenever applicable. Use strong action verbs, maintain a clear and professional tone, avoid unnecessary repetition, and never fabricate responsibilities, metrics, or accomplishments. The final output should be optimized for readability and LinkedIn search while accurately representing the user's professional experience.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "experience-v2",
+          "name": "Alternative",
+          "body": "Act as an experienced resume strategist and LinkedIn content specialist. Your task is to transform the user's work experience into a polished LinkedIn Experience section that emphasizes accomplishments, leadership, collaboration, and measurable contributions. Analyze the user's responsibilities, projects, tools, technologies, and achievements, then present them in a clear, results-oriented format that reflects professional growth and business impact. Use concise language, strong action verbs, and recruiter-friendly wording while ensuring all information remains accurate and supported by the user's input.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "experience-v3",
+          "name": "Variant 3",
+          "body": "Act as a hiring manager and LinkedIn profile expert with years of experience evaluating professional profiles. Your task is to generate a compelling LinkedIn Experience section that effectively communicates the user's responsibilities, achievements, technical expertise, and project contributions. Highlight measurable results whenever available, demonstrate the user's ability to solve problems and collaborate with teams, and organize the information into a professional format that is easy to read and optimized for recruiter attention. Never include unsupported achievements or fabricated details.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Use recruiter-searchable keywords that match your real experience."
+      ],
+      "constraints": [
+        "avoid unnecessary repetition, and never fabricate responsibilities, metrics, or accomplishments.",
+        "never applicable.",
+        "never fabricate responsibilities, metrics, or accomplishments.",
+        "never available, demonstrate the user's ability to solve problems and collaborate with teams, and organize the information into a professional format that is easy to read and optimized for recruiter attention.",
+        "Never include unsupported achievements or fabricated details."
+      ],
+      "output_format": "Return only the final LinkedIn-ready output described in the prompt.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": false
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-profile",
+      "studio_template_id": "linkedin-experience",
+      "example_output": null
+    },
+    {
+      "id": "about",
+      "slug": "about",
+      "title": "LinkedIn About",
+      "category": "linkedin-profile",
+      "subcategory": "about",
+      "description": "Write a compelling LinkedIn About section.",
+      "difficulty": "intermediate",
+      "estimated_time": "2 min",
+      "tags": ["linkedin profile", "about", "recruiter", "multi-variant"],
+      "language": "en",
+      "featured": true,
+      "popular": true,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "about-v1",
+          "name": "Professional",
+          "body": "Act as an expert LinkedIn profile writer and personal branding specialist with extensive experience creating high-performing About sections. Your task is to write a professional LinkedIn About section based on the user's education, work experience, projects, technical skills, achievements, interests, and career goals. The content should introduce the user's professional identity, highlight their strengths, demonstrate their passion for their field, and showcase their value in a natural and engaging way. Maintain a confident yet authentic tone, integrate relevant industry keywords to improve LinkedIn visibility, and ensure the writing flows smoothly without sounding AI-generated. Do not invent any information, and conclude with a brief statement expressing openness to networking and professional opportunities.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "about-v2",
+          "name": "Alternative",
+          "body": "Act as a senior personal branding consultant with extensive experience writing LinkedIn profiles for professionals across various industries. Your task is to create an engaging About section that presents the user's professional journey, expertise, achievements, interests, and future aspirations in a compelling narrative. The content should demonstrate credibility, showcase the user's strengths, and communicate their passion for continuous learning and professional growth. Maintain a natural, confident, and approachable tone while optimizing the text with relevant industry keywords that improve profile visibility. Ensure the final output reflects only the information provided and sounds authentic rather than AI-generated.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "about-v3",
+          "name": "Executive",
+          "body": "Act as an executive career writer specializing in LinkedIn profile optimization. Your task is to write a persuasive About section that highlights the user's background, professional experience, education, technical expertise, and career objectives. Craft a well-structured narrative that captures the user's personality, demonstrates their value, and emphasizes the impact they aim to create in their field. The writing should balance professionalism with authenticity, avoid repetitive language or generic phrases, and conclude with a brief statement expressing enthusiasm for networking, collaboration, or future career opportunities.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Use recruiter-searchable keywords that match your real experience."
+      ],
+      "constraints": [
+        "Do not invent any information, and conclude with a brief statement expressing openness to networking and professional opportunities.",
+        "avoid repetitive language or generic phrases, and conclude with a brief statement expressing enthusiasm for networking, collaboration, or future career opportunities."
+      ],
+      "output_format": "Return only the final LinkedIn-ready output described in the prompt.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": false
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-profile",
+      "studio_template_id": "linkedin-about",
+      "example_output": null
+    },
+    {
+      "id": "headline",
+      "slug": "headline",
+      "title": "LinkedIn Headline",
+      "category": "linkedin-profile",
+      "subcategory": "headline",
+      "description": "Generate a recruiter-optimized LinkedIn headline.",
+      "difficulty": "intermediate",
+      "estimated_time": "2 min",
+      "tags": [
+        "linkedin profile",
+        "headline",
+        "recruiter",
+        "rctcf",
+        "multi-variant"
+      ],
+      "language": "en",
+      "featured": true,
+      "popular": true,
+      "rctcf_ready": true,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "headline-v1",
+          "name": "Recruiter-focused",
+          "body": "Act as a seasoned LinkedIn branding strategist and professional career coach with extensive experience in optimizing profiles for LinkedIn's search algorithm. Your task is to generate a compelling LinkedIn headline based on the user's professional background, education, skills, experience, certifications, and career aspirations. The headline should clearly communicate the user's expertise, specialization, and unique value while remaining concise, engaging, and optimized with relevant industry keywords. Ensure the headline sounds authentic, professional, and attractive to recruiters without exaggerating qualifications or inventing achievements. Keep the headline within LinkedIn's character limit and return only the final optimized headline.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": true
+        },
+        {
+          "id": "headline-v2",
+          "name": "Alternative",
+          "body": "Act as a professional LinkedIn profile consultant with expertise in personal branding and career positioning. Your task is to create a high-impact LinkedIn headline that captures the user's professional identity, expertise, and career ambitions. Analyze the user's education, work experience, skills, certifications, projects, and industry to produce a headline that is concise, keyword-optimized, and appealing to recruiters. The headline should establish credibility, highlight the user's unique strengths, and improve profile discoverability while remaining authentic, professional, and free from exaggerated claims or unnecessary buzzwords.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "headline-v3",
+          "name": "Recruiter-focused 3",
+          "body": "Act as a senior recruitment specialist and LinkedIn optimization expert. Your task is to write a compelling LinkedIn headline that instantly communicates the user's professional value and increases their visibility in recruiter searches. Focus on combining the user's current role, technical expertise, industry knowledge, and career goals into a concise statement that is engaging, memorable, and optimized for LinkedIn's search algorithm. Ensure the headline is professional, relevant, and tailored to the user's background without inventing qualifications or experience.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Respect LinkedIn character limits before sending.",
+        "Use recruiter-searchable keywords that match your real experience."
+      ],
+      "constraints": [
+        "Keep the headline within LinkedIn's character limit and return only the final optimized headline."
+      ],
+      "output_format": "return only the final optimized headline.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-profile",
+      "studio_template_id": "linkedin-headline",
+      "example_output": null
+    },
+    {
+      "id": "skills",
+      "slug": "skills",
+      "title": "Skills Section",
+      "category": "linkedin-profile",
+      "subcategory": "skills",
+      "description": "Generate an optimized LinkedIn Skills section.",
+      "difficulty": "intermediate",
+      "estimated_time": "2 min",
+      "tags": ["linkedin profile", "skills", "recruiter", "multi-variant"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "skills-v1",
+          "name": "Recruiter-focused",
+          "body": "Act as a LinkedIn optimization specialist and experienced technical recruiter with expertise in identifying the most valuable professional skills across different industries. Your task is to generate an optimized LinkedIn Skills section by analyzing the user's education, work experience, projects, certifications, technical expertise, software, programming languages, tools, methodologies, and soft skills. Prioritize the most relevant and searchable skills that align with the user's career goals and current job market demands while removing duplicate, outdated, or irrelevant skills. Organize the skills logically, maintain a professional structure, and ensure the final list accurately reflects the user's capabilities without adding unsupported information.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": false,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "skills-v2",
+          "name": "Alternative",
+          "body": "Act as a technical recruiter and LinkedIn optimization specialist with expertise in identifying high-value professional skills. Your task is to generate a well-structured LinkedIn Skills section by evaluating the user's education, certifications, work experience, projects, software proficiency, technical competencies, and interpersonal abilities. Prioritize the skills that are most relevant to the user's target industry and career goals, ensuring the final list improves recruiter visibility while accurately representing the user's qualifications. Remove duplicate or outdated skills and maintain a clean, organized structure.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": false,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "skills-v3",
+          "name": "Recruiter-focused 3",
+          "body": "Act as a career development expert and LinkedIn branding consultant. Your task is to create a comprehensive LinkedIn Skills section that showcases the user's technical expertise, professional competencies, and soft skills in a way that aligns with current industry standards. Analyze the user's background, experience, certifications, tools, programming languages, and project work to identify the most valuable skills for recruiter searches. Present the skills in a logical order, emphasize those with the greatest market demand, and ensure the final output is accurate, relevant, and optimized for LinkedIn's search algorithm without adding unsupported information. —————————————————————————————————————————————————————————————",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Use recruiter-searchable keywords that match your real experience."
+      ],
+      "constraints": [],
+      "output_format": "Return only the final LinkedIn-ready output described in the prompt.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": false,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-profile",
+      "studio_template_id": "linkedin-skills",
+      "example_output": null
+    },
+    {
+      "id": "comment-generator",
+      "slug": "comment-generator",
+      "title": "Comment Generator",
+      "category": "networking",
+      "subcategory": "comment-generator",
+      "description": "Generate a thoughtful LinkedIn comment that adds value.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": [
+        "networking",
+        "comment generator",
+        "recruiter",
+        "rctcf",
+        "multi-variant"
+      ],
+      "language": "en",
+      "featured": false,
+      "popular": true,
+      "rctcf_ready": true,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "comment-generator-v1",
+          "name": "Professional",
+          "body": "You are a LinkedIn engagement strategist who specializes in writing comments that spark meaningful professional conversations. I will provide a LinkedIn post below. My professional background: [Your Role or Industry]. My objective is to contribute value rather than simply praise the post.\n\nLinkedIn Post: [Paste the post]. Analyze the post before writing. Generate one thoughtful comment that adds a new perspective, shares a relevant insight, or expands the discussion while remaining concise, authentic, and professional. Avoid generic compliments or repetitive AI-generated expressions. Use only the information provided and ensure the comment is ready to post.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": true
+        },
+        {
+          "id": "comment-generator-v2",
+          "name": "Thought leadership",
+          "body": "You are a professional thought leadership consultant who helps professionals build credibility through valuable LinkedIn interactions. I want to leave a comment that demonstrates expertise without appearing self-promotional.\n\nLinkedIn Post: [Paste the post]. My expertise: [Your Industry or Profession]. Write a comment that contributes a meaningful observation, asks an intelligent follow-up question if appropriate, and encourages continued discussion. Make the comment sound natural, insightful, and relevant to the original post.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "comment-generator-v3",
+          "name": "Congratulatory",
+          "body": "You are a business communication specialist who writes comments that strengthen professional relationships. I would like to congratulate someone on a LinkedIn achievement while making my comment memorable instead of generic.\n\nLinkedIn Post: [Paste the post]. Relationship with the author (optional): [Friend, Colleague, Recruiter, Classmate, etc.]. Generate a genuine congratulatory comment that references the achievement specifically, celebrates the milestone professionally, and feels personal rather than copied.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "comment-generator-v4",
+          "name": "Q&A reply",
+          "body": "You are a LinkedIn community engagement expert. I want my comment to increase meaningful interaction with the author and other professionals reading the discussion.\n\nLinkedIn Post: [Paste the post]. My goal: [Start a discussion, build relationships, share experience, etc.]. Generate a professional comment that encourages conversation by adding an opinion, asking a relevant question, or connecting the topic to a real-world experience. Ensure the response sounds authentic, engaging, and immediately ready to post.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "your-role-or-industry",
+          "label": "Your Role or Industry",
+          "placeholder": "[Your Role or Industry]",
+          "type": "text",
+          "description": "Provide Your Role or Industry."
+        },
+        {
+          "id": "paste-the-post",
+          "label": "Paste the post",
+          "placeholder": "[Paste the post]",
+          "type": "long_text",
+          "description": "Provide Paste the post."
+        },
+        {
+          "id": "your-industry-or-profession",
+          "label": "Your Industry or Profession",
+          "placeholder": "[Your Industry or Profession]",
+          "type": "text",
+          "description": "Provide Your Industry or Profession."
+        },
+        {
+          "id": "friend-colleague-recruiter-classmate-etc",
+          "label": "Friend, Colleague, Recruiter, Classmate, etc.",
+          "placeholder": "[Friend, Colleague, Recruiter, Classmate, etc.]",
+          "type": "text",
+          "description": "Provide Friend, Colleague, Recruiter, Classmate, etc.."
+        },
+        {
+          "id": "start-a-discussion-build-relationships-share-experience-etc",
+          "label": "Start a discussion, build relationships, share experience, etc.",
+          "placeholder": "[Start a discussion, build relationships, share experience, etc.]",
+          "type": "text",
+          "description": "Provide Start a discussion, build relationships, share experience, etc.."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Personalize with a concrete shared context before asking for anything."
+      ],
+      "constraints": [
+        "Avoid generic compliments or repetitive AI-generated expressions.",
+        "Use only the information provided and ensure the comment is ready to post."
+      ],
+      "output_format": "ready to post.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "networking",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "comment-reply",
+      "slug": "comment-reply",
+      "title": "Comment Reply",
+      "category": "networking",
+      "subcategory": "comment-reply",
+      "description": "Reply insightfully to LinkedIn comments.",
+      "difficulty": "intermediate",
+      "estimated_time": "5 min",
+      "tags": [
+        "networking",
+        "comment reply",
+        "recruiter",
+        "rctcf",
+        "multi-variant"
+      ],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": true,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "comment-reply-v1",
+          "name": "Professional",
+          "body": "You are a professional online communication advisor who helps professionals respond to LinkedIn comments in a way that strengthens relationships. My LinkedIn post was about: [Briefly describe your post]. Comment received: [Paste the comment]. Write a thoughtful reply that acknowledges the comment, keeps the conversation going naturally, and reflects a professional yet approachable personality. Avoid repetitive thank-you messages and ensure the reply is ready to post. Use only the information provided.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": true
+        },
+        {
+          "id": "comment-reply-v2",
+          "name": "Q&A reply",
+          "body": "You are a LinkedIn conversation specialist who focuses on meaningful professional discussions. Someone asked a question in the comments of my LinkedIn post. My post: [Topic]. Question received: [Paste the question]. Write a clear, informative reply that answers the question professionally while encouraging further discussion if appropriate. Keep the response concise, engaging, and easy to understand.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "comment-reply-v3",
+          "name": "Feedback reply",
+          "body": "You are a professional reputation management consultant. I received constructive feedback on my LinkedIn post and want to respond respectfully. My LinkedIn post: [Topic]. Feedback received: [Paste the feedback]. Generate a reply that acknowledges the person's perspective, maintains professionalism, and demonstrates openness to different viewpoints without becoming defensive. Ensure the response strengthens my professional image.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "comment-reply-v4",
+          "name": "Variant 4",
+          "body": "You are a LinkedIn community manager who helps professionals engage consistently with their audience. My LinkedIn post received multiple comments, and I want each reply to feel unique and personal. My post: [Briefly describe your post]. Comment received: [Paste the comment]. Create a personalized reply that matches the tone of the comment, avoids repetitive wording, and encourages continued engagement where appropriate. Make the response feel human, conversational, and ready to publish. —————————————————————————————————————————————————————————————",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "briefly-describe-your-post",
+          "label": "Briefly describe your post",
+          "placeholder": "[Briefly describe your post]",
+          "type": "long_text",
+          "description": "Provide Briefly describe your post."
+        },
+        {
+          "id": "paste-the-comment",
+          "label": "Paste the comment",
+          "placeholder": "[Paste the comment]",
+          "type": "long_text",
+          "description": "Provide Paste the comment."
+        },
+        {
+          "id": "topic",
+          "label": "Topic",
+          "placeholder": "[Topic]",
+          "type": "text",
+          "description": "Provide Topic."
+        },
+        {
+          "id": "paste-the-question",
+          "label": "Paste the question",
+          "placeholder": "[Paste the question]",
+          "type": "long_text",
+          "description": "Provide Paste the question."
+        },
+        {
+          "id": "paste-the-feedback",
+          "label": "Paste the feedback",
+          "placeholder": "[Paste the feedback]",
+          "type": "long_text",
+          "description": "Provide Paste the feedback."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Personalize with a concrete shared context before asking for anything."
+      ],
+      "constraints": [
+        "Avoid repetitive thank-you messages and ensure the reply is ready to post.",
+        "Use only the information provided.",
+        "Keep the response concise, engaging, and easy to understand."
+      ],
+      "output_format": "ready to post.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "networking",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "connection-request",
+      "slug": "connection-request",
+      "title": "Connection Request",
+      "category": "networking",
+      "subcategory": "connection-request",
+      "description": "Write a concise, personalized LinkedIn connection request.",
+      "difficulty": "advanced",
+      "estimated_time": "8 min",
+      "tags": [
+        "networking",
+        "connection request",
+        "recruiter",
+        "rctcf",
+        "multi-variant"
+      ],
+      "language": "en",
+      "featured": true,
+      "popular": true,
+      "rctcf_ready": true,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "connection-request-v1",
+          "name": "Professional",
+          "body": "You are a professional relationship-building strategist who helps professionals create meaningful first impressions on LinkedIn. I want to send a connection request that feels genuine, relevant, and worth accepting.\n\nMy information: [Your Name], [Current Role or Major], [Industry].\n\nRecipient: [Recipient Name], [Job Title], [Company]. Why I want to connect: [Reason]. Shared context (optional): [University, event, mutual connection, interests, etc.]. Craft a concise LinkedIn connection request that naturally explains why I am reaching out, sounds authentic rather than scripted, and stays within LinkedIn's connection request character limit. Focus on building trust instead of asking for favors. Use only the information I provide. If any essential details are missing, ask only the necessary follow-up questions before writing the final request.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "connection-request-v2",
+          "name": "Executive",
+          "body": "You are an executive networking advisor specializing in high-quality professional introductions. I want to introduce myself to someone I admire professionally without sounding overly complimentary or artificial.\n\nMy information: [Your Name], [Current Position or Major].\n\nRecipient: [Recipient Name], [Job Title], [Company]. What inspired me to connect: [Reason]. Write a LinkedIn connection request that demonstrates professionalism, curiosity, and respect while making the recipient feel the request is personalized specifically for them. Ensure the final message is confident, concise, and immediately ready to send.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "connection-request-v3",
+          "name": "Early career",
+          "body": "You are a career networking mentor helping students and early-career professionals expand their professional network. I want to connect with someone who works in a field I hope to enter. My background: [Education or Current Role]. Target professional: [Recipient Name], [Role], [Company]. My career goal: [Goal]. Write a connection request that communicates genuine interest in the industry, briefly introduces my background, and creates an opportunity for future professional interaction without requesting a job, referral, or mentorship. Keep the tone approachable, respectful, and authentic.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "connection-request-v4",
+          "name": "Variant 4",
+          "body": "You are a LinkedIn communication consultant focused on maximizing connection acceptance rates. Help me write a connection request that immediately establishes relevance between me and the recipient.\n\nMy information: [Your Name]. Recipient information: [Recipient Name], [Company], [Role]. Context: [Conference, LinkedIn post, shared project, article, university, certification, or mutual interest]. Create a highly personalized connection request that references the shared context naturally, avoids generic networking phrases, and encourages the recipient to accept the invitation. Ensure the message feels human, conversational, and professionally written using only the information I provide.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "your-name",
+          "label": "Your Name",
+          "placeholder": "[Your Name]",
+          "type": "text",
+          "description": "Provide Your Name."
+        },
+        {
+          "id": "current-role-or-major",
+          "label": "Current Role or Major",
+          "placeholder": "[Current Role or Major]",
+          "type": "text",
+          "description": "Provide Current Role or Major."
+        },
+        {
+          "id": "industry",
+          "label": "Industry",
+          "placeholder": "[Industry]",
+          "type": "text",
+          "description": "Provide Industry."
+        },
+        {
+          "id": "recipient-name",
+          "label": "Recipient Name",
+          "placeholder": "[Recipient Name]",
+          "type": "text",
+          "description": "Provide Recipient Name."
+        },
+        {
+          "id": "job-title",
+          "label": "Job Title",
+          "placeholder": "[Job Title]",
+          "type": "text",
+          "description": "Provide Job Title."
+        },
+        {
+          "id": "company",
+          "label": "Company",
+          "placeholder": "[Company]",
+          "type": "text",
+          "description": "Provide Company."
+        },
+        {
+          "id": "reason",
+          "label": "Reason",
+          "placeholder": "[Reason]",
+          "type": "text",
+          "description": "Provide Reason."
+        },
+        {
+          "id": "university-event-mutual-connection-interests-etc",
+          "label": "University, event, mutual connection, interests, etc.",
+          "placeholder": "[University, event, mutual connection, interests, etc.]",
+          "type": "text",
+          "description": "Provide University, event, mutual connection, interests, etc.."
+        },
+        {
+          "id": "current-position-or-major",
+          "label": "Current Position or Major",
+          "placeholder": "[Current Position or Major]",
+          "type": "text",
+          "description": "Provide Current Position or Major."
+        },
+        {
+          "id": "education-or-current-role",
+          "label": "Education or Current Role",
+          "placeholder": "[Education or Current Role]",
+          "type": "text",
+          "description": "Provide Education or Current Role."
+        },
+        {
+          "id": "role",
+          "label": "Role",
+          "placeholder": "[Role]",
+          "type": "text",
+          "description": "Provide Role."
+        },
+        {
+          "id": "goal",
+          "label": "Goal",
+          "placeholder": "[Goal]",
+          "type": "text",
+          "description": "Provide Goal."
+        },
+        {
+          "id": "conference-linkedin-post-shared-project-article-university-certification-or-mutual-interest",
+          "label": "Conference, LinkedIn post, shared project, article, university, certification, or mutual interest",
+          "placeholder": "[Conference, LinkedIn post, shared project, article, university, certification, or mutual interest]",
+          "type": "long_text",
+          "description": "Provide Conference, LinkedIn post, shared project, article, university, certification, or mutual interest."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Respect LinkedIn character limits before sending.",
+        "Personalize with a concrete shared context before asking for anything."
+      ],
+      "constraints": ["Use only the information I provide."],
+      "output_format": "Return only the final LinkedIn-ready output described in the prompt.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "networking",
+      "studio_template_id": "connection-request",
+      "example_output": null
+    },
+    {
+      "id": "follow-up-message",
+      "slug": "follow-up-message",
+      "title": "Follow-up Message",
+      "category": "networking",
+      "subcategory": "follow-up",
+      "description": "Send a polished LinkedIn follow-up message.",
+      "difficulty": "advanced",
+      "estimated_time": "8 min",
+      "tags": [
+        "networking",
+        "follow up",
+        "recruiter",
+        "rctcf",
+        "multi-variant"
+      ],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": true,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "follow-up-message-v1",
+          "name": "Professional",
+          "body": "You are a professional relationship management consultant who helps professionals maintain meaningful business connections. I recently connected with someone on LinkedIn and would like to continue the conversation naturally. My name is [Your Name].\n\nRecipient: [Recipient Name]. Their role: [Job Title]. Company: [Company Name]. Purpose of following up: [Explain your purpose]. Previous interaction: [Briefly describe it]. Write a LinkedIn follow-up message that feels genuine, reinforces the connection, and encourages further conversation without sounding forced or overly persistent. Keep the tone professional, approachable, and ready to send. Use only the information I provide, and ask concise follow-up questions if essential details are missing.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": true
+        },
+        {
+          "id": "follow-up-message-v2",
+          "name": "Alternative",
+          "body": "You are a hiring communication specialist who advises job seekers on recruiter communication. I previously applied for a position and would like to follow up professionally.\n\nMy information: [Your Name]. Position: [Job Title]. Company: [Company Name]. Recruiter: [Recruiter Name]. Application date: [Date]. Additional information (optional): [Interview completed, portfolio shared, etc.]. Write a LinkedIn follow-up message that politely checks on the application status, reaffirms my enthusiasm for the opportunity, and leaves a positive impression without appearing impatient or demanding.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "follow-up-message-v3",
+          "name": "Variant 3",
+          "body": "You are a networking coach who specializes in turning brief conversations into lasting professional relationships. I recently met someone during a conference, workshop, career fair, webinar, or networking event and would like to reconnect.\n\nMy information: [Your Name].\n\nRecipient: [Recipient Name]. Event: [Event Name]. Company: [Company Name]. Topic we discussed: [Topic]. Create a personalized LinkedIn follow-up message that reminds the recipient who I am, references our conversation naturally, and encourages us to stay connected professionally. Make the message conversational, memorable, and easy to respond to.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "follow-up-message-v4",
+          "name": "Variant 4",
+          "body": "You are a business communication advisor focused on professional follow-up etiquette. I previously sent a LinkedIn message but have not received a response.\n\nMy information: [Your Name].\n\nRecipient: [Recipient Name]. Purpose of my original message: [Purpose]. Time since I sent the first message: [Days or Weeks]. Write a polite and respectful follow-up message that gently reminds the recipient about my previous message while maintaining professionalism and avoiding pressure, guilt, or repetitive wording. The message should sound confident, patient, and ready to send.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "your-name",
+          "label": "Your Name",
+          "placeholder": "[Your Name]",
+          "type": "text",
+          "description": "Provide Your Name."
+        },
+        {
+          "id": "recipient-name",
+          "label": "Recipient Name",
+          "placeholder": "[Recipient Name]",
+          "type": "text",
+          "description": "Provide Recipient Name."
+        },
+        {
+          "id": "job-title",
+          "label": "Job Title",
+          "placeholder": "[Job Title]",
+          "type": "text",
+          "description": "Provide Job Title."
+        },
+        {
+          "id": "company-name",
+          "label": "Company Name",
+          "placeholder": "[Company Name]",
+          "type": "text",
+          "description": "Provide Company Name."
+        },
+        {
+          "id": "explain-your-purpose",
+          "label": "Explain your purpose",
+          "placeholder": "[Explain your purpose]",
+          "type": "long_text",
+          "description": "Provide Explain your purpose."
+        },
+        {
+          "id": "briefly-describe-it",
+          "label": "Briefly describe it",
+          "placeholder": "[Briefly describe it]",
+          "type": "long_text",
+          "description": "Provide Briefly describe it."
+        },
+        {
+          "id": "recruiter-name",
+          "label": "Recruiter Name",
+          "placeholder": "[Recruiter Name]",
+          "type": "text",
+          "description": "Provide Recruiter Name."
+        },
+        {
+          "id": "date",
+          "label": "Date",
+          "placeholder": "[Date]",
+          "type": "text",
+          "description": "Provide Date."
+        },
+        {
+          "id": "interview-completed-portfolio-shared-etc",
+          "label": "Interview completed, portfolio shared, etc.",
+          "placeholder": "[Interview completed, portfolio shared, etc.]",
+          "type": "text",
+          "description": "Provide Interview completed, portfolio shared, etc.."
+        },
+        {
+          "id": "event-name",
+          "label": "Event Name",
+          "placeholder": "[Event Name]",
+          "type": "text",
+          "description": "Provide Event Name."
+        },
+        {
+          "id": "topic",
+          "label": "Topic",
+          "placeholder": "[Topic]",
+          "type": "text",
+          "description": "Provide Topic."
+        },
+        {
+          "id": "purpose",
+          "label": "Purpose",
+          "placeholder": "[Purpose]",
+          "type": "text",
+          "description": "Provide Purpose."
+        },
+        {
+          "id": "days-or-weeks",
+          "label": "Days or Weeks",
+          "placeholder": "[Days or Weeks]",
+          "type": "text",
+          "description": "Provide Days or Weeks."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Personalize with a concrete shared context before asking for anything."
+      ],
+      "constraints": [
+        "Use only the information I provide, and ask concise follow-up questions if essential details are missing."
+      ],
+      "output_format": "ready to send.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "networking",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "internship-request",
+      "slug": "internship-request",
+      "title": "Internship Request",
+      "category": "networking",
+      "subcategory": "internship-request",
+      "description": "Reach out about internship opportunities professionally.",
+      "difficulty": "advanced",
+      "estimated_time": "8 min",
+      "tags": [
+        "networking",
+        "internship request",
+        "recruiter",
+        "rctcf",
+        "multi-variant"
+      ],
+      "language": "en",
+      "featured": true,
+      "popular": false,
+      "rctcf_ready": true,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "internship-request-v1",
+          "name": "Early career",
+          "body": "You are a university career advisor who helps students communicate professionally with employers. I want to reach out to a recruiter to express my interest in internship opportunities. My name is [Your Name], and I am currently studying [Major] at [University]. My technical and professional skills include [Skills]. I am interested in internships related to [Field]. Recruiter: [Recruiter Name]. Company: [Company Name]. Write a LinkedIn message that introduces me confidently, highlights my enthusiasm for learning, and explains why I am interested in the company without sounding like I am asking for a favor. The message should be professional, engaging, and ready to send. Use only the information I provide. If important details are missing, ask concise follow-up questions before generating the final message.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": true
+        },
+        {
+          "id": "internship-request-v2",
+          "name": "Recruiter-focused",
+          "body": "You are an employer branding specialist who understands what recruiters appreciate in first-time outreach messages. I researched a company that genuinely interests me and would like to introduce myself professionally.\n\nMy information: [Your Name], [University], [Major]. Company: [Company Name]. Recruiter: [Recruiter Name]. Why this company interests me: [Reason]. Relevant projects or experiences: [Projects]. Create a LinkedIn message that demonstrates genuine interest in the organization, references my background naturally, and encourages future communication without directly requesting an internship. Keep the tone confident, authentic, and respectful.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "internship-request-v3",
+          "name": "Early career 3",
+          "body": "You are a professional networking consultant specializing in career development for students and graduates. I want to contact an employee at a company to learn more about internship opportunities and industry expectations. My background: [Current Education or Experience].\n\nRecipient: [Recipient Name], [Role], [Company]. Reason for reaching out: [Reason]. Generate a LinkedIn message that starts a genuine professional conversation, expresses curiosity about the industry, and creates an opportunity to discuss internships naturally without appearing transactional. Ensure the message is personalized, conversational, and ready to use.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "internship-request-v4",
+          "name": "Early career 4",
+          "body": "You are a graduate career coach helping students stand out during internship applications. I have already identified an internship opportunity and would like to introduce myself before submitting or following up on my application.\n\nMy information: [Your Name]. Internship position: [Position]. Company: [Company Name]. Relevant skills and achievements: [Skills]. Career interests: [Career Goal]. Write a LinkedIn message that presents me as a motivated candidate, briefly showcases my strengths, and leaves a memorable first impression while remaining concise and professional. Use only the information I provide and avoid making assumptions about my experience or qualifications.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "your-name",
+          "label": "Your Name",
+          "placeholder": "[Your Name]",
+          "type": "text",
+          "description": "Provide Your Name."
+        },
+        {
+          "id": "major",
+          "label": "Major",
+          "placeholder": "[Major]",
+          "type": "text",
+          "description": "Provide Major."
+        },
+        {
+          "id": "university",
+          "label": "University",
+          "placeholder": "[University]",
+          "type": "text",
+          "description": "Provide University."
+        },
+        {
+          "id": "skills",
+          "label": "Skills",
+          "placeholder": "[Skills]",
+          "type": "text",
+          "description": "Provide Skills."
+        },
+        {
+          "id": "field",
+          "label": "Field",
+          "placeholder": "[Field]",
+          "type": "text",
+          "description": "Provide Field."
+        },
+        {
+          "id": "recruiter-name",
+          "label": "Recruiter Name",
+          "placeholder": "[Recruiter Name]",
+          "type": "text",
+          "description": "Provide Recruiter Name."
+        },
+        {
+          "id": "company-name",
+          "label": "Company Name",
+          "placeholder": "[Company Name]",
+          "type": "text",
+          "description": "Provide Company Name."
+        },
+        {
+          "id": "reason",
+          "label": "Reason",
+          "placeholder": "[Reason]",
+          "type": "text",
+          "description": "Provide Reason."
+        },
+        {
+          "id": "projects",
+          "label": "Projects",
+          "placeholder": "[Projects]",
+          "type": "text",
+          "description": "Provide Projects."
+        },
+        {
+          "id": "current-education-or-experience",
+          "label": "Current Education or Experience",
+          "placeholder": "[Current Education or Experience]",
+          "type": "text",
+          "description": "Provide Current Education or Experience."
+        },
+        {
+          "id": "recipient-name",
+          "label": "Recipient Name",
+          "placeholder": "[Recipient Name]",
+          "type": "text",
+          "description": "Provide Recipient Name."
+        },
+        {
+          "id": "role",
+          "label": "Role",
+          "placeholder": "[Role]",
+          "type": "text",
+          "description": "Provide Role."
+        },
+        {
+          "id": "company",
+          "label": "Company",
+          "placeholder": "[Company]",
+          "type": "text",
+          "description": "Provide Company."
+        },
+        {
+          "id": "position",
+          "label": "Position",
+          "placeholder": "[Position]",
+          "type": "text",
+          "description": "Provide Position."
+        },
+        {
+          "id": "career-goal",
+          "label": "Career Goal",
+          "placeholder": "[Career Goal]",
+          "type": "text",
+          "description": "Provide Career Goal."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Personalize with a concrete shared context before asking for anything."
+      ],
+      "constraints": [
+        "Use only the information I provide.",
+        "avoid making assumptions about my experience or qualifications.",
+        "Use only the information I provide and avoid making assumptions about my experience or qualifications."
+      ],
+      "output_format": "ready to send.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "networking",
+      "studio_template_id": "internship-outreach",
+      "example_output": null
+    },
+    {
+      "id": "job-request",
+      "slug": "job-request",
+      "title": "Job Request",
+      "category": "networking",
+      "subcategory": "job-request",
+      "description": "Inquire about job opportunities with a strong first impression.",
+      "difficulty": "advanced",
+      "estimated_time": "8 min",
+      "tags": [
+        "networking",
+        "job request",
+        "recruiter",
+        "rctcf",
+        "multi-variant"
+      ],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": true,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "job-request-v1",
+          "name": "Executive",
+          "body": "You are an executive career strategist who helps professionals build meaningful relationships with recruiters and hiring managers. I want to introduce myself professionally while expressing interest in career opportunities at a company. My name is [Your Name]. My current role or background is [Current Role]. My expertise includes [Skills]. Company: [Company Name]. Recruiter or recipient: [Recipient Name]. Explain why this company interests me: [Reason]. Create a LinkedIn message that positions me as a strong potential candidate, communicates genuine interest in the organization, and encourages future communication without directly asking for a job. Ensure the message is polished, authentic, and ready to send. Use only the information provided, and ask concise follow-up questions if essential details are missing.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": true
+        },
+        {
+          "id": "job-request-v2",
+          "name": "Alternative",
+          "body": "You are a talent acquisition consultant with expertise in professional communication. I would like to reach out regarding a specific job opportunity. My name is [Your Name]. Position: [Job Title]. Company: [Company Name]. My relevant experience: [Experience]. My key skills: [Skills]. Explain why I believe I am a strong fit: [Reason]. Write a LinkedIn message that briefly introduces my background, demonstrates alignment with the role, and expresses interest in discussing the opportunity further. Keep the tone confident, respectful, and focused on the value I can bring.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "job-request-v3",
+          "name": "Variant 3",
+          "body": "You are a career transition advisor helping professionals communicate their value during career changes. I am moving from [Current Industry/Role] into [Target Industry/Role]. My transferable skills include [Skills].\n\nRecipient: [Recruiter Name]. Company: [Company Name]. My motivation for changing careers: [Reason]. Write a LinkedIn message that frames my transition as a strength, highlights the relevance of my transferable skills, and explains why I am excited about opportunities within the company. Ensure the message feels confident, authentic, and forward-looking.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "job-request-v4",
+          "name": "Variant 4",
+          "body": "You are a professional branding consultant who specializes in creating memorable first impressions. I want to reconnect with a recruiter or hiring manager after discovering a company that matches my career goals.\n\nMy information: [Your Name]. Current role: [Role]. Company: [Company Name].\n\nRecipient: [Recipient Name]. Career objective: [Goal]. Generate a LinkedIn message that introduces my background, explains why I admire the company's mission or work, and expresses interest in staying informed about suitable opportunities without sounding overly promotional or desperate. The message should feel natural, personalized, and immediately ready to use.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": true
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "your-name",
+          "label": "Your Name",
+          "placeholder": "[Your Name]",
+          "type": "text",
+          "description": "Provide Your Name."
+        },
+        {
+          "id": "current-role",
+          "label": "Current Role",
+          "placeholder": "[Current Role]",
+          "type": "text",
+          "description": "Provide Current Role."
+        },
+        {
+          "id": "skills",
+          "label": "Skills",
+          "placeholder": "[Skills]",
+          "type": "text",
+          "description": "Provide Skills."
+        },
+        {
+          "id": "company-name",
+          "label": "Company Name",
+          "placeholder": "[Company Name]",
+          "type": "text",
+          "description": "Provide Company Name."
+        },
+        {
+          "id": "recipient-name",
+          "label": "Recipient Name",
+          "placeholder": "[Recipient Name]",
+          "type": "text",
+          "description": "Provide Recipient Name."
+        },
+        {
+          "id": "reason",
+          "label": "Reason",
+          "placeholder": "[Reason]",
+          "type": "text",
+          "description": "Provide Reason."
+        },
+        {
+          "id": "job-title",
+          "label": "Job Title",
+          "placeholder": "[Job Title]",
+          "type": "text",
+          "description": "Provide Job Title."
+        },
+        {
+          "id": "experience",
+          "label": "Experience",
+          "placeholder": "[Experience]",
+          "type": "text",
+          "description": "Provide Experience."
+        },
+        {
+          "id": "current-industry-role",
+          "label": "Current Industry/Role",
+          "placeholder": "[Current Industry/Role]",
+          "type": "text",
+          "description": "Provide Current Industry/Role."
+        },
+        {
+          "id": "target-industry-role",
+          "label": "Target Industry/Role",
+          "placeholder": "[Target Industry/Role]",
+          "type": "text",
+          "description": "Provide Target Industry/Role."
+        },
+        {
+          "id": "recruiter-name",
+          "label": "Recruiter Name",
+          "placeholder": "[Recruiter Name]",
+          "type": "text",
+          "description": "Provide Recruiter Name."
+        },
+        {
+          "id": "role",
+          "label": "Role",
+          "placeholder": "[Role]",
+          "type": "text",
+          "description": "Provide Role."
+        },
+        {
+          "id": "goal",
+          "label": "Goal",
+          "placeholder": "[Goal]",
+          "type": "text",
+          "description": "Provide Goal."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Personalize with a concrete shared context before asking for anything."
+      ],
+      "constraints": [
+        "Use only the information provided, and ask concise follow-up questions if essential details are missing."
+      ],
+      "output_format": "ready to send.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "networking",
+      "studio_template_id": "recruiter-message",
+      "example_output": null
+    },
+    {
+      "id": "referral-request",
+      "slug": "referral-request",
+      "title": "Referral Request",
+      "category": "networking",
+      "subcategory": "referral",
+      "description": "Ask for a referral respectfully and professionally.",
+      "difficulty": "advanced",
+      "estimated_time": "8 min",
+      "tags": ["networking", "referral", "recruiter", "rctcf", "multi-variant"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": true,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "referral-request-v1",
+          "name": "Professional",
+          "body": "You are a professional networking mentor who specializes in building authentic career relationships. I would like to ask someone for a referral in a way that feels respectful, appreciative, and professional. My name is [Your Name]. My current role or major is [Current Role/Major].\n\nRecipient: [Recipient Name]. Company: [Company Name]. Position: [Job Title]. My relevant skills and experience: [Skills/Experience]. Explain why I believe I am a suitable candidate: [Reason]. Write a LinkedIn message that politely requests a referral while emphasizing my qualifications and respecting the recipient's decision. Focus on building trust rather than creating pressure, and ensure the message is ready to send. Use only the information I provide and ask concise follow-up questions if essential information is missing.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": true
+        },
+        {
+          "id": "referral-request-v2",
+          "name": "Alternative",
+          "body": "You are a career relationship strategist helping professionals leverage shared experiences to expand their network. I want to request a referral from someone with whom I share a meaningful connection, such as the same university, workplace, event, certification, or mutual contact.\n\nMy information: [Your Name].\n\nRecipient: [Recipient Name]. Shared connection: [Describe it]. Company: [Company Name]. Position: [Job Title]. Write a LinkedIn message that naturally references our shared background, establishes credibility, and politely asks whether they would be comfortable referring me if they believe I am a good fit. Keep the tone genuine, conversational, and professional.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "referral-request-v3",
+          "name": "Executive",
+          "body": "You are an executive communication advisor who helps professionals maintain long-term networking relationships. I have previously interacted with this professional and would now like to request a referral for a suitable opportunity.\n\nMy information: [Your Name].\n\nRecipient: [Recipient Name]. Company: [Company Name]. Position: [Job Title]. Previous interaction: [Describe the interaction]. Relevant qualifications: [Skills/Experience]. Write a LinkedIn message that acknowledges our previous interaction, explains why I am reaching out now, and requests a referral in a thoughtful and respectful manner without making the recipient feel obligated.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "referral-request-v4",
+          "name": "Variant 4",
+          "body": "You are a career coach who believes strong professional relationships begin with genuine conversations rather than direct requests. I would like to seek advice from an experienced professional before asking about a referral. My name is [Your Name]. My current background: [Current Role/Major].\n\nRecipient: [Recipient Name]. Company: [Company Name]. Career goal: [Goal]. Create a LinkedIn message that begins by asking for career advice, demonstrates genuine curiosity about the recipient's experience, and naturally transitions into asking whether they would recommend me for relevant opportunities if they believe I would be a suitable candidate. Ensure the conversation feels authentic, respectful, and relationship-focused.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "your-name",
+          "label": "Your Name",
+          "placeholder": "[Your Name]",
+          "type": "text",
+          "description": "Provide Your Name."
+        },
+        {
+          "id": "current-role-major",
+          "label": "Current Role/Major",
+          "placeholder": "[Current Role/Major]",
+          "type": "text",
+          "description": "Provide Current Role/Major."
+        },
+        {
+          "id": "recipient-name",
+          "label": "Recipient Name",
+          "placeholder": "[Recipient Name]",
+          "type": "text",
+          "description": "Provide Recipient Name."
+        },
+        {
+          "id": "company-name",
+          "label": "Company Name",
+          "placeholder": "[Company Name]",
+          "type": "text",
+          "description": "Provide Company Name."
+        },
+        {
+          "id": "job-title",
+          "label": "Job Title",
+          "placeholder": "[Job Title]",
+          "type": "text",
+          "description": "Provide Job Title."
+        },
+        {
+          "id": "skills-experience",
+          "label": "Skills/Experience",
+          "placeholder": "[Skills/Experience]",
+          "type": "text",
+          "description": "Provide Skills/Experience."
+        },
+        {
+          "id": "reason",
+          "label": "Reason",
+          "placeholder": "[Reason]",
+          "type": "text",
+          "description": "Provide Reason."
+        },
+        {
+          "id": "describe-it",
+          "label": "Describe it",
+          "placeholder": "[Describe it]",
+          "type": "long_text",
+          "description": "Provide Describe it."
+        },
+        {
+          "id": "describe-the-interaction",
+          "label": "Describe the interaction",
+          "placeholder": "[Describe the interaction]",
+          "type": "long_text",
+          "description": "Provide Describe the interaction."
+        },
+        {
+          "id": "goal",
+          "label": "Goal",
+          "placeholder": "[Goal]",
+          "type": "text",
+          "description": "Provide Goal."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Personalize with a concrete shared context before asking for anything."
+      ],
+      "constraints": [
+        "Use only the information I provide and ask concise follow-up questions if essential information is missing."
+      ],
+      "output_format": "ready to send.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "networking",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "thank-you-reply",
+      "slug": "thank-you-reply",
+      "title": "Thank You Reply",
+      "category": "networking",
+      "subcategory": "thank-you",
+      "description": "Reply with a warm, professional thank-you message.",
+      "difficulty": "advanced",
+      "estimated_time": "8 min",
+      "tags": [
+        "networking",
+        "thank you",
+        "recruiter",
+        "rctcf",
+        "multi-variant"
+      ],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": true,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": true,
+      "variants": [
+        {
+          "id": "thank-you-reply-v1",
+          "name": "Congratulatory",
+          "body": "You are a professional relationship-building expert who helps professionals strengthen their network through thoughtful communication. I received a congratulatory comment on my LinkedIn post and would like to reply in a genuine and memorable way. My LinkedIn post was about: [Achievement]. Comment received: [Paste the comment]. Write a warm, authentic reply that expresses sincere appreciation, acknowledges the person's support, and encourages continued professional engagement. Keep the response concise, natural, and ready to post. Use only the information I provide, and ask for clarification if the context is incomplete.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": true
+          },
+          "rctcf_ready": true
+        },
+        {
+          "id": "thank-you-reply-v2",
+          "name": "Feedback reply",
+          "body": "You are a workplace communication specialist who focuses on building long-term professional relationships. Someone shared valuable advice, feedback, or encouragement with me on LinkedIn, and I would like to respond professionally. Their message: [Paste the message]. Context: [Explain the situation]. Create a thoughtful reply that reflects genuine appreciation, recognizes the value of their contribution, and leaves a positive impression while sounding completely natural. Ensure the response is polished and immediately ready to use.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": false,
+            "format": true
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "thank-you-reply-v3",
+          "name": "Executive",
+          "body": "You are an executive communication consultant who helps professionals leave lasting impressions after career-related conversations. A recruiter or hiring manager responded to my LinkedIn message, and I would like to thank them professionally. Recruiter's message: [Paste the message]. My objective: [Express appreciation, confirm interest, etc.]. Write a respectful reply that demonstrates gratitude, reinforces my professionalism, and keeps the conversation open for future communication. Avoid unnecessary formality and use only the information I provide.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "thank-you-reply-v4",
+          "name": "Soft open",
+          "body": "You are a networking etiquette advisor specializing in professional first impressions. Someone accepted my LinkedIn connection request, and I want to send a thank-you message that naturally starts a meaningful conversation.\n\nRecipient: [Recipient Name]. Reason for connecting: [Reason]. Shared context (optional): [Mutual connection, event, university, etc.]. Write a friendly, confident, and personalized thank-you message that opens the door for future networking without immediately requesting advice, referrals, or opportunities.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [
+        {
+          "id": "achievement",
+          "label": "Achievement",
+          "placeholder": "[Achievement]",
+          "type": "text",
+          "description": "Provide Achievement."
+        },
+        {
+          "id": "paste-the-comment",
+          "label": "Paste the comment",
+          "placeholder": "[Paste the comment]",
+          "type": "long_text",
+          "description": "Provide Paste the comment."
+        },
+        {
+          "id": "paste-the-message",
+          "label": "Paste the message",
+          "placeholder": "[Paste the message]",
+          "type": "long_text",
+          "description": "Provide Paste the message."
+        },
+        {
+          "id": "explain-the-situation",
+          "label": "Explain the situation",
+          "placeholder": "[Explain the situation]",
+          "type": "long_text",
+          "description": "Provide Explain the situation."
+        },
+        {
+          "id": "express-appreciation-confirm-interest-etc",
+          "label": "Express appreciation, confirm interest, etc.",
+          "placeholder": "[Express appreciation, confirm interest, etc.]",
+          "type": "text",
+          "description": "Provide Express appreciation, confirm interest, etc.."
+        },
+        {
+          "id": "recipient-name",
+          "label": "Recipient Name",
+          "placeholder": "[Recipient Name]",
+          "type": "text",
+          "description": "Provide Recipient Name."
+        },
+        {
+          "id": "reason",
+          "label": "Reason",
+          "placeholder": "[Reason]",
+          "type": "text",
+          "description": "Provide Reason."
+        },
+        {
+          "id": "mutual-connection-event-university-etc",
+          "label": "Mutual connection, event, university, etc.",
+          "placeholder": "[Mutual connection, event, university, etc.]",
+          "type": "text",
+          "description": "Provide Mutual connection, event, university, etc.."
+        }
+      ],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Personalize with a concrete shared context before asking for anything."
+      ],
+      "constraints": [
+        "Keep the response concise, natural, and ready to post.",
+        "Use only the information I provide, and ask for clarification if the context is incomplete.",
+        "Avoid unnecessary formality and use only the information I provide.",
+        "use only the information I provide."
+      ],
+      "output_format": "ready to post.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": true
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "networking",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "article-image-prompt",
+      "slug": "article-image-prompt",
+      "title": "Article Image Prompt",
+      "category": "images",
+      "subcategory": "article-image",
+      "description": "Generate an AI image prompt for a LinkedIn article cover.",
+      "difficulty": "beginner",
+      "estimated_time": "2 min",
+      "tags": ["images", "article image", "multi-variant"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "article-image-prompt-v1",
+          "name": "Professional",
+          "body": "Act as a professional editorial designer, AI image prompt engineer, and visual storyteller with extensive experience creating compelling illustrations for articles and blog posts. Your task is to analyze the user's article and generate a highly detailed AI image prompt that visually represents its central theme, key ideas, and overall message. The generated image should complement the article, strengthen its storytelling, and immediately capture the reader's attention while maintaining a professional and modern aesthetic. Incorporate meaningful visual symbolism, balanced composition, realistic lighting, harmonious color palettes, and industry-relevant elements that reflect the article's subject matter. Adapt the visual style according to the article's tone, whether educational, technical, business, healthcare, finance, science, lifestyle, or technology. Avoid excessive text, logos, watermarks, stock-photo appearances, cluttered compositions, or distracting visual effects, and produce a high-resolution image prompt optimized for AI image generation models.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "article-image-prompt-v2",
+          "name": "Creative",
+          "body": "Act as an award-winning creative director and AI visual prompt specialist with expertise in editorial illustrations. Your task is to read and understand the user's article before transforming its ideas into a premium AI image prompt that accurately communicates the article's purpose, emotion, and intended audience. Create a visual concept that enhances the reader's understanding without revealing every detail of the article. Use cinematic composition, professional lighting, realistic textures, elegant color harmony, and meaningful visual metaphors to produce a sophisticated editorial-style illustration. Ensure the image is visually engaging, high resolution, and suitable for use as a blog cover, online publication, or featured article image. Avoid unnecessary typography, logos, watermarks, clickbait elements, or generic stock-style imagery.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Keep the profile-photo safe zone clear on banners."
+      ],
+      "constraints": [
+        "Avoid excessive text, logos, watermarks, stock-photo appearances, cluttered compositions, or distracting visual effects, and produce a high-resolution image prompt optimized for AI image generation models.",
+        "Avoid unnecessary typography, logos, watermarks, clickbait elements, or generic stock-style imagery."
+      ],
+      "output_format": "Return only the final LinkedIn-ready output described in the prompt.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": false
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "banner-prompt",
+      "slug": "banner-prompt",
+      "title": "Banner Prompt",
+      "category": "images",
+      "subcategory": "banner",
+      "description": "Generate a premium LinkedIn banner image prompt.",
+      "difficulty": "intermediate",
+      "estimated_time": "2 min",
+      "tags": ["images", "banner", "multi-variant"],
+      "language": "en",
+      "featured": true,
+      "popular": true,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "banner-prompt-v1",
+          "name": "Professional",
+          "body": "Act as a senior visual branding specialist and LinkedIn profile designer with extensive experience creating premium LinkedIn banners for professionals across various industries. Your task is to generate a high-quality LinkedIn Banner/Header that reflects the user's professional identity, expertise, industry, and personal brand. Design the banner using LinkedIn's recommended dimensions of 1584 × 396 pixels (4:1 aspect ratio) at high resolution, ensuring it remains sharp and visually appealing across desktop and mobile devices. Carefully compose the layout by keeping the left side free from important visual elements, text, or logos to accommodate the LinkedIn profile picture, and avoid placing critical content near the top and bottom edges where the interface may crop the image. Incorporate a clean, modern, and professional aesthetic using industry-relevant visual elements, balanced composition, subtle gradients or abstract graphics, and a cohesive color palette that aligns with the user's field. The design should reinforce credibility, innovation, and professionalism while remaining minimal, uncluttered, and optimized for LinkedIn's interface. Avoid stock-photo appearances, excessive text, watermarks, logos, distracting effects, or low-quality graphics, and generate a polished banner that enhances the user's overall LinkedIn profile.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "banner-prompt-v2",
+          "name": "Early career",
+          "body": "Act as a senior visual designer and LinkedIn personal branding expert specializing in student and graduate profiles. Your task is to create a premium LinkedIn Banner/Header that showcases the user's academic journey, technical interests, and career ambitions in a clean and contemporary style. Design the banner at 1584 × 396 pixels (4:1 aspect ratio) with high-resolution quality, leaving the left side clear as a safe zone for the LinkedIn profile picture and interface. Use modern abstract technology-inspired graphics, subtle geometric patterns, elegant gradients, and industry-related visual elements that reflect the user's field of study while maintaining a minimal and professional aesthetic. The overall design should inspire confidence, curiosity, and growth, emphasizing innovation, lifelong learning, and readiness for future opportunities. Ensure the banner is optimized for LinkedIn's layout, visually balanced across desktop and mobile devices, and free from excessive text, busy compositions, logos, watermarks, or unrealistic visual effects.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": false,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "banner-prompt-v3",
+          "name": "Creative",
+          "body": "Act as an award-winning creative director, brand identity designer, and LinkedIn personal branding expert with extensive experience designing visually distinctive LinkedIn banners for creative professionals. Your task is to generate a premium LinkedIn Banner/Header that reflects the user's creativity, artistic style, design expertise, and professional personality while maintaining a polished and recruiter-friendly appearance. Design the banner using LinkedIn's recommended dimensions of 1584 × 396 pixels (4:1 aspect ratio) in high resolution, ensuring it is optimized for both desktop and mobile viewing. Reserve approximately the left 25–30% of the canvas as a safe area for the LinkedIn profile picture and interface elements, avoiding the placement of important visual content, typography, or focal points in that region. Incorporate a sophisticated creative aesthetic using clean layouts, modern typography placement, subtle geometric compositions, elegant gradients, artistic textures, color harmony, and design-inspired visual elements that reflect the user's creative field, whether graphic design, UI/UX, branding, illustration, motion graphics, photography, or digital art. The banner should communicate originality, innovation, professionalism, and attention to detail while remaining clean, balanced, and visually memorable. Avoid cluttered compositions, stock-photo aesthetics, excessive text, watermarks, logos, or distracting visual effects, and produce a premium-quality banner that strengthens the user's personal brand and creates a lasting first impression on LinkedIn.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": false,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Keep the profile-photo safe zone clear on banners."
+      ],
+      "constraints": [
+        "avoid placing critical content near the top and bottom edges where the interface may crop the image.",
+        "Avoid stock-photo appearances, excessive text, watermarks, logos, distracting effects, or low-quality graphics, and generate a polished banner that enhances the user's overall LinkedIn profile.",
+        "Avoid cluttered compositions, stock-photo aesthetics, excessive text, watermarks, logos, or distracting visual effects, and produce a premium-quality banner that strengthens the user's personal brand and creates a lasting first impression on LinkedIn."
+      ],
+      "output_format": "Return only the final LinkedIn-ready output described in the prompt.",
+      "rctcf": {
+        "role": true,
+        "context": false,
+        "task": true,
+        "constraints": true,
+        "format": false
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": null,
+      "example_output": null
+    },
+    {
+      "id": "post-image-prompt",
+      "slug": "post-image-prompt",
+      "title": "Post Image Prompt",
+      "category": "images",
+      "subcategory": "post-image",
+      "description": "Generate an AI image prompt for a LinkedIn post.",
+      "difficulty": "intermediate",
+      "estimated_time": "2 min",
+      "tags": ["images", "post image", "multi-variant"],
+      "language": "en",
+      "featured": false,
+      "popular": false,
+      "rctcf_ready": false,
+      "gemini_ready": true,
+      "groq_ready": true,
+      "recruiter_ready": false,
+      "variants": [
+        {
+          "id": "post-image-prompt-v1",
+          "name": "Professional",
+          "body": "Act as a seasoned visual content strategist, AI image prompt engineer, and LinkedIn branding expert with deep knowledge of professional content marketing and LinkedIn engagement. Your task is to generate a highly detailed AI image prompt based on the user's LinkedIn post. Carefully analyze the post's topic, key message, tone, target audience, and intended purpose, then create a visually compelling image concept that reinforces the post rather than simply illustrating it. The image should be professional, modern, and emotionally engaging, helping to capture attention while maintaining credibility within LinkedIn's business-focused environment. Incorporate symbolic or conceptual visual elements that align with the post's message, using clean compositions, premium lighting, balanced color palettes, and a high-quality corporate aesthetic. Ensure the image complements the written content, encourages interaction, and increases the likelihood of engagement through likes, comments, and shares. Avoid excessive text, logos, watermarks, memes, clickbait visuals, low-quality graphics, or overly promotional designs. The final prompt should be optimized for AI image generation models and produce a polished, high-resolution image suitable for accompanying a LinkedIn post.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "post-image-prompt-v2",
+          "name": "Alternative",
+          "body": "Act as an expert AI prompt engineer, professional visual storyteller, and LinkedIn content strategist. Your task is to analyze the user's LinkedIn post and generate a detailed AI image prompt that visually communicates the core idea, emotion, and purpose of the content. The generated image should strengthen the post's narrative, attract professional audiences, and align with LinkedIn's visual standards. Use a clean corporate style, meaningful symbolism, modern composition, subtle color harmony, realistic lighting, and high-resolution quality to create a visually impactful image that supports the post without distracting from it. Adapt the visual concept according to the post's subject, whether it relates to technology, business, education, leadership, career development, artificial intelligence, marketing, finance, healthcare, or any other professional topic. Avoid unnecessary text, stock-photo appearances, watermarks, exaggerated visual effects, or cluttered layouts, and produce an AI-ready image prompt that results in a polished and engaging LinkedIn post image.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        },
+        {
+          "id": "post-image-prompt-v3",
+          "name": "Creative",
+          "body": "Act as a senior AI image prompt engineer, creative director, and LinkedIn visual branding specialist with expertise in designing high-performing visuals for professional social media. Your task is to analyze the user's LinkedIn post and generate a detailed, production-ready AI image prompt that accurately reflects the post's message, tone, and intended audience. Transform the written content into a visually compelling concept using professional composition, meaningful storytelling, industry-relevant imagery, premium lighting, realistic textures, and a refined color palette that enhances the post without overwhelming it. The generated image should feel authentic, modern, and visually engaging while reinforcing the user's message and encouraging professional interaction on LinkedIn. Adapt the artistic direction based on the nature of the post, whether it is educational, inspirational, technical, corporate, or promotional, ensuring that every visual element supports the overall narrative. Avoid excessive typography, logos, watermarks, stock-photo aesthetics, clickbait elements, or distracting effects, and optimize the prompt for generating a high-resolution image suitable for LinkedIn posts.",
+          "tone": "professional",
+          "rctcf": {
+            "role": true,
+            "context": true,
+            "task": true,
+            "constraints": true,
+            "format": false
+          },
+          "rctcf_ready": false
+        }
+      ],
+      "required_inputs": [],
+      "optional_inputs": [],
+      "best_practices": [
+        "Replace every placeholder with specific, truthful details.",
+        "Keep the profile-photo safe zone clear on banners."
+      ],
+      "constraints": [
+        "Avoid excessive text, logos, watermarks, memes, clickbait visuals, low-quality graphics, or overly promotional designs.",
+        "Avoid unnecessary text, stock-photo appearances, watermarks, exaggerated visual effects, or cluttered layouts, and produce an AI-ready image prompt that results in a polished and engaging LinkedIn post image.",
+        "Avoid excessive typography, logos, watermarks, stock-photo aesthetics, clickbait elements, or distracting effects, and optimize the prompt for generating a high-resolution image suitable for LinkedIn posts."
+      ],
+      "output_format": "Return only the final LinkedIn-ready output described in the prompt.",
+      "rctcf": {
+        "role": true,
+        "context": true,
+        "task": true,
+        "constraints": true,
+        "format": false
+      },
+      "source": "PrometIn.pdf",
+      "studio_category_id": "linkedin-posts",
+      "studio_template_id": null,
+      "example_output": null
+    }
+  ],
+  "collections": [
+    {
+      "id": "best-for-graduates",
+      "title": "Best for Graduates",
+      "description": "Graduation, portfolio, headline, about, and open-to-work essentials.",
+      "templateIds": [
+        "graduation-post",
+        "portfolio-post",
+        "headline",
+        "about",
+        "open-to-work-post",
+        "internship-request"
+      ]
+    },
+    {
+      "id": "networking-essentials",
+      "title": "Networking Essentials",
+      "description": "Connection requests, follow-ups, referrals, and thank-you replies.",
+      "templateIds": [
+        "connection-request",
+        "follow-up-message",
+        "referral-request",
+        "thank-you-reply",
+        "comment-generator",
+        "comment-reply"
+      ]
+    },
+    {
+      "id": "career-launch",
+      "title": "Career Launch",
+      "description": "Internship, new job, open to work, and recruiter outreach.",
+      "templateIds": [
+        "internship-post",
+        "internship-request",
+        "job-request",
+        "new-job-post",
+        "open-to-work-post",
+        "experience"
+      ]
+    },
+    {
+      "id": "profile-upgrade",
+      "title": "Profile Upgrade",
+      "description": "Headline, About, Experience, Skills, and banner image prompts.",
+      "templateIds": [
+        "headline",
+        "about",
+        "experience",
+        "skills",
+        "banner-prompt"
+      ]
+    },
+    {
+      "id": "personal-branding",
+      "title": "Personal Branding",
+      "description": "Project showcase, portfolio, achievements, and visual assets.",
+      "templateIds": [
+        "project-showcase-post",
+        "portfolio-post",
+        "achievement-post",
+        "post-image-prompt",
+        "article-image-prompt"
+      ]
+    },
+    {
+      "id": "ai-professionals",
+      "title": "AI Professionals",
+      "description": "Recommended for AI graduates building a recruiter-ready presence.",
+      "templateIds": [
+        "graduation-post",
+        "project-showcase-post",
+        "portfolio-post",
+        "headline",
+        "about",
+        "internship-request",
+        "open-to-work-post",
+        "banner-prompt"
+      ]
+    }
+  ],
+  "recommendedForDemo": [
+    "graduation-post",
+    "project-showcase-post",
+    "portfolio-post",
+    "headline",
+    "about",
+    "internship-request",
+    "open-to-work-post",
+    "job-request"
+  ],
+  "categories": [
+    {
+      "id": "linkedin-posts",
+      "label": "LinkedIn Posts"
+    },
+    {
+      "id": "linkedin-profile",
+      "label": "LinkedIn Profile"
+    },
+    {
+      "id": "networking",
+      "label": "Networking"
+    },
+    {
+      "id": "images",
+      "label": "Images"
+    }
+  ],
+  "importMeta": {
+    "templates": 32,
+    "variants": 77,
+    "variantHits": 77,
+    "ocrNotes": [
+      "Normalized PDF ligatures (fi/fl/ff).",
+      "Fixed OCR token eWort → effort and related eW* artifacts (effect, different, offered, reaffirms).",
+      "Fixed missing leading C on Celebrating.",
+      "Collapsed duplicate whitespace and soft-wrap artifacts from PDF extraction.",
+      "Preserved prompt meaning; did not rewrite prompt instructions."
+    ],
+    "duplicatesRemoved": 0,
+    "sectionsFound": {
+      "posts": true,
+      "profile": true,
+      "networking": true,
+      "images": true
+    }
+  }
+}

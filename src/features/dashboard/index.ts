@@ -1,0 +1,14 @@
+export { DashboardShell } from "@/features/dashboard/components/dashboard-shell";
+export { DashboardHome } from "@/features/dashboard/components/dashboard-home";
+export { ComingSoonPage } from "@/features/dashboard/components/coming-soon-page";
+export { DashboardPanel } from "@/features/dashboard/components/section/dashboard-panel";
+export { SectionHeader } from "@/features/dashboard/components/section/section-header";
+export { DashboardWelcome } from "@/features/dashboard/components/dashboard-welcome";
+export { PromptStudioCard } from "@/features/dashboard/components/prompt-studio-card";
+export { DashboardKpiCard } from "@/features/dashboard/components/dashboard-kpi-card";
+export { QuickActionCard } from "@/features/dashboard/components/quick-actions";
+export { ContinueSessionCard } from "@/features/dashboard/components/continue-session-card";
+export { RecentPromptItem } from "@/features/dashboard/components/recent-prompt-item";
+export { ActivityItem } from "@/features/dashboard/components/recent-activity";
+export { DailyTipCard } from "@/features/dashboard/components/daily-tip-card";
+export { dashboardNavItems } from "@/features/dashboard/lib/nav";
