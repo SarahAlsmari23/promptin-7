@@ -6,6 +6,7 @@ It helps users craft, analyze, optimize, and reuse recruiter-ready LinkedIn prom
 
 This repository is the **main collaborative codebase** for the PromptIn MVP.
 
+To visite PromptIn : https://promptin-project.vercel.app
 ## Current status
 
 Stable MVP with:
